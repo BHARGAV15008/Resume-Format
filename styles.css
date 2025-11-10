@@ -1,0 +1,449 @@
+@import url("https://fonts.googleapis.com/css2?family=Source+Sans+Pro:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700;1,900&display=swap");
+
+* {
+  font-family: "Source Sans Pro" !important;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* Page Layout with proper sizing */
+.sheet {
+  overflow: hidden;
+  position: relative;
+}
+
+#page1,
+#page2 {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 0;
+  margin: 0;
+}
+
+/* Typography - Reduced sizes for better fit */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+p,
+ul,
+li,
+table,
+th,
+td {
+  font-size: 10pt;
+  line-height: 1.5;
+}
+
+a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+strong {
+  font-weight: 600 !important;
+}
+
+/* Header Section - Reduced spacing */
+#header {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+  padding: 5px 0;
+}
+
+#name {
+  text-transform: uppercase;
+  font-weight: 700 !important;
+  font-size: 20pt;
+  margin-bottom: 5px;
+  color: #1f2937;
+}
+
+#contact-info {
+  text-align: center;
+  line-height: 1.3;
+}
+
+#contact-line1,
+#contact-line2 {
+  font-size: 9pt;
+  margin: 1px 0;
+}
+
+/* IIITD Logo - Adjusted position */
+.iiitd-logo {
+  position: absolute;
+  display: block;
+  top: 15px;
+  right: 15px;
+  width: 70px;
+  height: auto;
+  z-index: 10;
+}
+
+/* Section Styling - Reduced margins */
+.section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+  margin-top: 12px;
+  page-break-inside: avoid;
+}
+
+.section-title {
+  font-size: 10pt;
+  font-weight: 700 !important;
+  text-transform: uppercase;
+  width: 100%;
+  background: linear-gradient(135deg, #e5e7eb 0%, #d1d5db 100%);
+  padding: 4px 6px !important;
+  margin-bottom: 5px !important;
+  border-left: 3px solid #2563eb;
+  color: #1f2937;
+}
+
+.section-element {
+  width: 98%;
+  margin: 3px auto;
+  display: flex;
+  flex-direction: column;
+  page-break-inside: avoid;
+}
+
+/* Professional Summary - Reduced spacing */
+#professional-summary {
+  margin-bottom: 10px;
+}
+
+#summary-text {
+  font-size: 9.5pt;
+  line-height: 1.3;
+  text-align: justify;
+  margin: 0 6px;
+  color: #374151;
+}
+
+/* Education Section - Compact layout */
+#education .section-element {
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 5px;
+  align-items: flex-start;
+}
+
+.left,
+.right {
+  display: flex;
+  flex-direction: column;
+}
+
+.left {
+  flex: 1;
+  padding-right: 10px;
+}
+
+.right {
+  flex: 0 0 auto;
+  min-width: 120px;
+}
+
+.left p,
+.right p {
+  margin: 0.5px 0 !important;
+  font-size: 9pt;
+}
+
+.right p {
+  text-align: right;
+}
+
+.left p:first-child {
+  font-weight: 600;
+  color: #1f2937;
+  font-size: 9.5pt;
+}
+
+/* Skills Section - Compact grid */
+#skill-grid {
+  width: 98%;
+  margin: 5px auto;
+  display: grid;
+  grid-template-columns: 140px auto;
+  gap: 6px 10px;
+  font-size: 9pt;
+}
+
+.grid-row {
+  display: contents;
+}
+
+.skill-category {
+  font-weight: 600;
+  color: #1f2937;
+  align-self: start;
+}
+
+.skill-list {
+  line-height: 1.3;
+  text-align: justify;
+}
+
+/* Work Experience and Projects - Compact layout */
+#work-experience .section-element,
+#projects .section-element {
+  flex-direction: column;
+  width: 98%;
+  margin: 5px auto;
+  border-left: 2px solid #e5e7eb;
+  padding-left: 8px;
+  page-break-inside: avoid;
+}
+
+.heading {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-bottom: 3px;
+  align-items: flex-start;
+}
+
+.heading .left {
+  flex: 1;
+  padding-right: 10px;
+}
+
+.heading .right {
+  flex: 0 0 auto;
+  min-width: 120px;
+}
+
+.heading .left p:first-child {
+  font-weight: 600;
+  color: #1f2937;
+  font-size: 9.5pt;
+}
+
+.heading .left p:nth-child(2) {
+  font-style: italic;
+  color: #4b5563;
+  font-size: 9pt;
+}
+
+.heading .right p {
+  font-weight: 600;
+  color: #4b5563;
+  font-size: 9pt;
+  text-align: right;
+}
+
+/* Lists - Compact spacing */
+ul {
+  width: 98%;
+  margin: 2px auto;
+  list-style: disc;
+  list-style-position: inside;
+  text-indent: -15px;
+  margin-left: 17px;
+}
+
+li {
+  margin: 2px 0;
+  line-height: 1.2;
+  text-align: justify;
+  font-size: 9pt;
+}
+
+ul li::marker {
+  font-size: 0.8em;
+  color: #6b7280;
+}
+
+.underline {
+  text-decoration: underline;
+  color: #1f2937;
+}
+
+/* Certifications, Achievements, and Interests - Compact lists */
+#certifications-list,
+#achievements-list,
+#interests-list {
+  text-indent: -12px;
+  margin-left: 15px;
+}
+
+#certifications-list li,
+#achievements-list li,
+#interests-list li {
+  margin: 1px 0;
+  line-height: 1.2;
+}
+
+/* Signature Section - Compact */
+.ppts {
+  margin-top: 10px;
+  padding: 5px 0;
+  border-top: 1px solid #e5e7eb;
+}
+
+#signature-section {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 5px;
+}
+
+#signature-section p {
+  font-size: 9pt;
+}
+
+/* Page break controls */
+.page-break {
+  page-break-before: always;
+}
+
+.no-break {
+  page-break-inside: avoid;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 8.27in) {
+  .iiitd-logo {
+    width: 60px;
+    top: 10px;
+    right: 10px;
+  }
+
+  #name {
+    font-size: 18pt;
+  }
+
+  #skill-grid {
+    grid-template-columns: 130px auto;
+    gap: 5px 8px;
+  }
+}
+
+/* Print Styles - Critical for PDF output */
+@media print {
+  @page {
+    size: A4;
+    margin: 0.4in;
+  }
+
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .sheet {
+    page-break-after: always;
+  }
+
+  .sheet:last-child {
+    page-break-after: avoid;
+  }
+
+  .section {
+    page-break-inside: avoid;
+    margin-bottom: 6px;
+  }
+
+  .section-element {
+    page-break-inside: avoid;
+    margin-bottom: 3px;
+  }
+
+  #work-experience .section-element,
+  #projects .section-element {
+    page-break-inside: avoid;
+  }
+
+  a {
+    color: #2563eb !important;
+  }
+
+  .section-title {
+    background: #e5e7eb !important;
+    -webkit-print-color-adjust: exact;
+  }
+
+  /* Prevent widows and orphans */
+  p,
+  li {
+    orphans: 3;
+    widows: 3;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    page-break-after: avoid;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+  .section-title {
+    background: #000 !important;
+    color: #fff !important;
+  }
+
+  a {
+    color: #0000ff !important;
+  }
+}
+
+/* Specific fixes for content overflow */
+#projects .section-element {
+  margin-bottom: 6px;
+}
+
+#projects .section-element ul {
+  margin-bottom: 3px;
+}
+
+/* Leadership section styling */
+#leadership .section-element {
+  margin-bottom: 3px;
+}
+
+#leadership ul {
+  margin-bottom: 2px;
+}
+
+#leadership li {
+  margin: 1px 0;
+  line-height: 1.2;
+}
