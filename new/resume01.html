@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baraiya Chetankumar - AI Resume Assistant</title>
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Feather Icons for iconography -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        /* Custom styles */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+        }
+        .section-title {
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 8px;
+            margin-bottom: 16px;
+            font-size: 1.20rem;
+            font-weight: 700;
+            color: #111827;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .ai-button {
+            display: inline-flex;
+            align-items: center;
+            padding: 4px 8px;
+            background-color: #eef2ff;
+            color: #4f46e5;
+            font-size: 0.850rem;
+            font-weight: 600;
+            border-radius: 9999px;
+            border: 1px solid #c7d2fe;
+            transition: all 0.2s;
+        }
+        .ai-button:hover {
+            background-color: #e0e7ff;
+            box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+        }
+        .loader {
+            border: 2px solid #f3f3f3;
+            border-top: 2px solid #4f46e5;
+            border-radius: 50%;
+            width: 16px;
+            height: 16px;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        /* Print-specific styles */
+        @media print {
+            .no-print { display: none !important; }
+            body { background-color: #fff; }
+            .printable-area { box-shadow: none !important; margin: 0; max-width: 100%; padding: 0; }
+            @page { size: A4; margin: 20mm; }
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Main container -->
+    <div class="container mx-auto max-w-5xl p-4 sm:p-6 lg:p-8">
+        
+        <!-- Top Controls -->
+        <div class="no-print mb-6 text-right">
+            <button onclick="window.print()" class="inline-flex items-center px-4 py-2 bg-blue-600 text-white font-semibold rounded-lg shadow-md hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500">
+                <i data-feather="printer" class="w-4 h-4 mr-2"></i>
+                Download / Print as PDF
+            </button>
+        </div>
+
+        <!-- Resume Content -->
+        <div id="resume-content" class="bg-white shadow-lg rounded-lg p-6 sm:p-8 printable-area">
+
+            <!-- Header -->
+            <header class="text-center mb-8">
+                <h1 id="resume-name" class="text-4xl sm:text-3.5xl font-bold text-gray-900 tracking-tight">BARAIYA CHETANKUMAR</h1>
+                <div class="mt-4 flex flex-wrap justify-center items-center gap-x-5 gap-y-2 text-gray-600">
+                    <div class="flex items-center">
+                        <i data-feather="map-pin" class="w-4 h-4 mr-2"></i>
+                        <span>At: Karmadiya, Ta: Mahuva, Bhavnagar, 364145</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i data-feather="phone" class="w-4 h-4 mr-2"></i>
+                        <span>+91-9510438145</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i data-feather="mail" class="w-4 h-4 mr-2"></i>
+                        <a href="mailto:chetanmb2004@gmail.com" class="text-blue-600 hover:underline">chetanmb2004@gmail.com</a>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Main Content -->
+            <main>
+                <!-- Career Objective -->
+                <section class="mb-8">
+                    <h2 class="section-title">
+                        <span>Career Objective</span>
+                        <button id="rewrite-objective-btn" class="ai-button no-print">
+                            ✨ Rewrite with AI
+                        </button>
+                    </h2>
+                    <p id="career-objective-text" class="text-gray-700 leading-relaxed">
+                        Looking for a position that would profit from my educational experience and contributing positively in and outside the workplace. I am a responsible individual who takes pride in my positive approach and would like to help your business grow by offering these qualities at your disposal.
+                    </p>
+                </section>
+
+                <!-- Personal Details -->
+                <section class="mb-8">
+                    <h2 class="section-title"><span>Personal Details</span></h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-4">
+                        <div><strong>Date of Birth:</strong> 12 August 2004</div>
+                        <div><strong>Marital Status:</strong> Unmarried</div>
+                        <div><strong>Gender:</strong> Male</div>
+                        <div><strong>Caste:</strong> General</div>
+                        <div><strong>Nationality:</strong> Indian</div>
+                        <div><strong>Languages Known:</strong> Gujarati, Hindi, English</div>
+                        <div><strong>Hobbies:</strong> Reading, Sports</div>
+                    </div>
+                </section>
+
+                <!-- Education -->
+                <section class="mb-8">
+                    <h2 class="section-title"><span>Education Qualification</span></h2>
+                    <div class="overflow-x-auto">
+                        <table id="education-table" class="w-full text-left border-collapse">
+                            <thead>
+                                <tr class="bg-gray-100">
+                                    <th class="p-3 font-semibold text-gray-700 border-b">Degree</th>
+                                    <th class="p-3 font-semibold text-gray-700 border-b">Board/University</th>
+                                    <th class="p-3 font-semibold text-gray-700 border-b text-center">Passing Year</th>
+                                    <th class="p-3 font-semibold text-gray-700 border-b text-right">Result</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td class="p-3 border-b">S.S.C.</td><td class="p-3 border-b">Gujarat Secondary And Higher Secondary Education Board</td><td class="p-3 border-b text-center">2019</td><td class="p-3 border-b text-right">56.17%</td></tr>
+                                <tr><td class="p-3 border-b">H.S.C.</td><td class="p-3 border-b">Gujarat Secondary And Higher Secondary Education Board</td><td class="p-3 border-b text-center">2021</td><td class="p-3 border-b text-right">44.29%</td></tr>
+                                <tr><td class="p-3 border-b">B.A.</td><td class="p-3 border-b">Sardar Patel University</td><td class="p-3 border-b text-center">2024</td><td class="p-3 border-b text-right">5.7/10</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- Declaration -->
+                <section>
+                    <h2 class="section-title"><span>Declaration</span></h2>
+                    <p class="text-gray-700 italic">
+                        I do hereby declare that the particulars of information and facts stated herein above are true, correct and complete to the best of my knowledge and belief.
+                    </p>
+                </section>
+            </main>
+
+            <!-- Footer -->
+            <footer class="mt-12 pt-6 border-t border-gray-200">
+                <div class="flex justify-between items-end">
+                    <div><p class="text-gray-600"><strong>Place:</strong> Karmadiya</p></div>
+                    <div class="text-right"><p class="text-gray-600">Yours Faithfully</p><p class="font-bold text-gray-900 mt-2">BARAIYA CHETANKUMAR</p></div>
+                </div>
+            </footer>
+        </div>
+
+        <!-- AI Cover Letter Generator -->
+        <div id="cover-letter-generator" class="no-print mt-8 bg-white shadow-lg rounded-lg p-6 sm:p-8">
+             <h2 class="section-title">
+                <span>✨ AI Cover Letter Generator</span>
+            </h2>
+            <div class="mb-4">
+                <label for="job-title" class="block text-sm font-medium text-gray-700 mb-1">Job Title / Company Name (optional)</label>
+                <input type="text" id="job-title" class="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500" placeholder="e.g., Software Engineer at Google">
+            </div>
+            <button id="generate-cover-letter-btn" class="w-full inline-flex justify-center items-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+                Generate Cover Letter
+            </button>
+            <div id="cover-letter-output-container" class="mt-6 hidden">
+                <h3 class="text-lg font-semibold text-gray-900 mb-2">Generated Cover Letter:</h3>
+                <textarea id="cover-letter-output" rows="15" class="w-full p-3 border border-gray-300 rounded-md bg-gray-50" readonly></textarea>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal for AI Suggestions -->
+    <div id="ai-modal" class="no-print fixed inset-0 bg-gray-600 bg-opacity-50 overflow-y-auto h-full w-full hidden">
+        <div class="relative top-20 mx-auto p-5 border w-full max-w-2xl shadow-lg rounded-md bg-white">
+            <div class="mt-3 text-center">
+                <h3 class="text-lg leading-6 font-medium text-gray-900">✨ AI-Powered Suggestions</h3>
+                <div id="modal-content" class="mt-2 px-7 py-3">
+                    <!-- AI content will be loaded here -->
+                </div>
+                <div class="items-center px-4 py-3">
+                    <button id="close-modal" class="px-4 py-2 bg-gray-200 text-gray-800 rounded-md hover:bg-gray-300">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Initialize Feather Icons
+        feather.replace();
+
+        // --- DOM Elements ---
+        const rewriteObjectiveBtn = document.getElementById('rewrite-objective-btn');
+        const generateCoverLetterBtn = document.getElementById('generate-cover-letter-btn');
+        const modal = document.getElementById('ai-modal');
+        const modalContent = document.getElementById('modal-content');
+        const closeModalBtn = document.getElementById('close-modal');
+        const coverLetterOutputContainer = document.getElementById('cover-letter-output-container');
+        const coverLetterOutput = document.getElementById('cover-letter-output');
+        
+        // --- Gemini API Configuration ---
+        const API_KEY = ""; // Leave empty, handled by the environment
+        const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${API_KEY}`;
+
+        // --- Helper Functions ---
+        function showLoader(button, originalText) {
+            button.disabled = true;
+            button.innerHTML = `<div class="loader mr-2"></div> Processing...`;
+        }
+
+        function hideLoader(button, originalText) {
+            button.disabled = false;
+            button.innerHTML = originalText;
+        }
+
+        async function callGeminiAPI(prompt) {
+            const payload = {
+                contents: [{ role: "user", parts: [{ text: prompt }] }]
+            };
+            try {
+                const response = await fetch(API_URL, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+                if (!response.ok) {
+                    throw new Error(`API Error: ${response.statusText}`);
+                }
+                const result = await response.json();
+                if (result.candidates && result.candidates.length > 0) {
+                    return result.candidates[0].content.parts[0].text;
+                }
+                return "Sorry, I couldn't generate a response. Please try again.";
+            } catch (error) {
+                console.error("Gemini API call failed:", error);
+                return `An error occurred: ${error.message}. Please check the console for details.`;
+            }
+        }
+
+        // --- Event Listeners ---
+        rewriteObjectiveBtn.addEventListener('click', async () => {
+            const originalText = rewriteObjectiveBtn.innerHTML;
+            showLoader(rewriteObjectiveBtn, originalText);
+            
+            const currentObjective = document.getElementById('career-objective-text').innerText;
+            const prompt = `Rewrite the following career objective in three different, professional styles. Make them concise and impactful. Do not use markdown, just provide the plain text for each suggestion separated by "---".\n\nOriginal Objective: "${currentObjective}"`;
+            
+            const response = await callGeminiAPI(prompt);
+            const suggestions = response.split('---').map(s => s.trim());
+
+            modalContent.innerHTML = ''; // Clear previous content
+            suggestions.forEach(suggestion => {
+                if(suggestion) {
+                    const p = document.createElement('p');
+                    p.className = 'border p-3 my-2 rounded-md bg-gray-50 text-left';
+                    p.textContent = suggestion;
+                    const useBtn = document.createElement('button');
+                    useBtn.textContent = 'Use this one';
+                    useBtn.className = 'block mt-2 text-sm text-indigo-600 hover:underline';
+                    useBtn.onclick = () => {
+                        document.getElementById('career-objective-text').textContent = suggestion;
+                        modal.classList.add('hidden');
+                    };
+                    p.appendChild(useBtn);
+                    modalContent.appendChild(p);
+                }
+            });
+
+            hideLoader(rewriteObjectiveBtn, originalText);
+            modal.classList.remove('hidden');
+        });
+
+        generateCoverLetterBtn.addEventListener('click', async () => {
+            const originalText = generateCoverLetterBtn.innerHTML;
+            showLoader(generateCoverLetterBtn, originalText);
+
+            const jobTitle = document.getElementById('job-title').value;
+            const resumeText = getResumeText();
+            const prompt = `Based on the following resume, write a professional and enthusiastic cover letter.
+            The applicant is applying for the position of "${jobTitle || 'a relevant position'}".
+            The letter should be well-structured, highlighting the applicant's education and suitability for the role based on their career objective.
+            Keep it concise and to the point. Address it to "Hiring Manager".
+            
+            Resume Details:
+            ${resumeText}
+            
+            Generate only the text of the cover letter.`;
+
+            const response = await callGeminiAPI(prompt);
+            coverLetterOutput.value = response;
+            coverLetterOutputContainer.classList.remove('hidden');
+            hideLoader(generateCoverLetterBtn, originalText);
+        });
+
+        closeModalBtn.addEventListener('click', () => {
+            modal.classList.add('hidden');
+        });
+        
+        window.addEventListener('click', (event) => {
+            if (event.target == modal) {
+                modal.classList.add('hidden');
+            }
+        });
+
+        // --- Data Extraction for Prompts ---
+        function getResumeText() {
+            let text = `Name: ${document.getElementById('resume-name').innerText}\n\n`;
+            text += `Career Objective: ${document.getElementById('career-objective-text').innerText}\n\n`;
+            text += "Education:\n";
+            const tableRows = document.getElementById('education-table').querySelectorAll('tbody tr');
+            tableRows.forEach(row => {
+                const cells = row.querySelectorAll('td');
+                text += `- ${cells[0].innerText}, ${cells[1].innerText}, Passed in ${cells[2].innerText}, Result: ${cells[3].innerText}\n`;
+            });
+            return text;
+        }
+
+    </script>
+</body>
+</html>

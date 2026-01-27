@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Bhargav Jani - Professional Resume</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/normalize/7.0.0/normalize.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/paper-css/0.4.1/paper.css"
+    />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Source+Sans+Pro:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700;1,900&display=swap");
+
+      * {
+        font-family: "Source Sans Pro" !important;
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+      }
+
+      @page {
+        size: A4;
+        margin: 0.5in;
+      }
+
+      body {
+        background: white;
+        font-size: 10pt;
+        line-height: 1.3;
+        color: #333;
+      }
+
+      .A4 {
+        width: 210mm;
+        min-height: 297mm;
+      }
+
+      .sheet {
+        overflow: visible;
+        padding: 10mm;
+        page-break-after: always;
+      }
+
+      .sheet:last-child {
+        page-break-after: avoid;
+      }
+
+      /* Page Layout */
+      #page1,
+      #page2 {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+      }
+
+      /* Typography */
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6,
+      p {
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+
+      p,
+      ul,
+      li,
+      table,
+      th,
+      td {
+        font-size: 10pt;
+        line-height: 1.3;
+      }
+
+      a {
+        color: #2563eb;
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      strong {
+        font-weight: 600 !important;
+      }
+
+      /* Header Section */
+      #header {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 12px;
+        padding: 8px 0;
+        position: relative;
+      }
+
+      #name {
+        text-transform: uppercase;
+        font-weight: 700 !important;
+        font-size: 20pt;
+        margin-bottom: 6px;
+        color: #1f2937;
+      }
+
+      #contact-info {
+        text-align: center;
+        line-height: 1.3;
+      }
+
+      #contact-line1,
+      #contact-line2 {
+        font-size: 9pt;
+        margin: 2px 0;
+      }
+
+      /* IIITD Logo */
+      .iiitd-logo {
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 70px;
+        height: auto;
+      }
+
+      /* Section Styling */
+      .section {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 10px;
+      }
+
+      .section-title {
+        font-size: 10pt;
+        font-weight: 700 !important;
+        text-transform: uppercase;
+        width: 100%;
+        background: linear-gradient(135deg, #e5e7eb 0%, #d1d5db 100%);
+        padding: 4px 6px !important;
+        margin-bottom: 6px !important;
+        border-left: 3px solid #2563eb;
+        color: #1f2937;
+      }
+
+      .section-element {
+        width: 100%;
+        margin: 4px 0;
+        display: flex;
+        flex-direction: column;
+      }
+
+      /* Professional Summary */
+      #professional-summary {
+        margin-bottom: 12px;
+      }
+
+      #summary-text {
+        font-size: 10pt;
+        line-height: 1.3;
+        text-align: justify;
+        margin: 0 4px;
+        color: #374151;
+      }
+
+      /* Education Section */
+      #education .section-element {
+        flex-direction: row;
+        justify-content: space-between;
+        margin-bottom: 6px;
+        align-items: flex-start;
+      }
+
+      .left,
+      .right {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .left {
+        flex: 1;
+        margin-right: 10px;
+      }
+
+      .right {
+        flex-shrink: 0;
+        text-align: right;
+        min-width: 80px;
+      }
+
+      .left p,
+      .right p {
+        margin: 1px 0 !important;
+        font-size: 9pt;
+      }
+
+      .left p:first-child {
+        font-weight: 600;
+        color: #1f2937;
+        font-size: 10pt;
+      }
+
+      /* Skills Section */
+      #skill-grid {
+        width: 100%;
+        margin: 6px 0;
+        display: grid;
+        grid-template-columns: 140px 1fr;
+        gap: 6px 10px;
+        font-size: 9pt;
+      }
+
+      .grid-row {
+        display: contents;
+      }
+
+      .skill-category {
+        font-weight: 600;
+        color: #1f2937;
+        align-self: start;
+      }
+
+      .skill-list {
+        line-height: 1.3;
+        text-align: justify;
+      }
+
+      /* Work Experience and Projects */
+      #work-experience .section-element,
+      #projects .section-element {
+        flex-direction: column;
+        width: 100%;
+        margin: 6px 0;
+        border-left: 2px solid #e5e7eb;
+        padding-left: 8px;
+      }
+
+      .heading {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        margin-bottom: 4px;
+        align-items: flex-start;
+      }
+
+      .heading .left {
+        flex: 1;
+        margin-right: 10px;
+      }
+
+      .heading .right {
+        flex-shrink: 0;
+        text-align: right;
+        min-width: 100px;
+      }
+
+      .heading .left p:first-child {
+        font-weight: 600;
+        color: #1f2937;
+        font-size: 10pt;
+      }
+
+      .heading .right p {
+        font-weight: 600;
+        color: #4b5563;
+        font-size: 9pt;
+      }
+
+      /* Lists */
+      ul {
+        width: 100%;
+        margin: 4px 0;
+        list-style: disc;
+        list-style-position: inside;
+        padding-left: 0;
+        text-indent: -12px;
+        margin-left: 15px;
+      }
+
+      li {
+        margin: 2px 0;
+        line-height: 1.3;
+        text-align: justify;
+        font-size: 9pt;
+      }
+
+      ul li::marker {
+        font-size: 0.8em;
+        color: #6b7280;
+      }
+
+      .underline {
+        text-decoration: underline;
+        color: #1f2937;
+      }
+
+      /* Certifications and Achievements */
+      #certifications-list,
+      #achievements-list,
+      #interests-list {
+        text-indent: -12px;
+        margin-left: 15px;
+      }
+
+      /* Signature Section */
+      .ppts {
+        margin-top: 12px;
+        padding: 8px 0;
+        border-top: 1px solid #e5e7eb;
+      }
+
+      #signature-section {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 8px;
+      }
+
+      #signature-section p {
+        font-size: 9pt;
+      }
+
+      /* Responsive adjustments */
+      @media screen and (max-width: 8.27in) {
+        .iiitd-logo {
+          width: 60px;
+        }
+
+        #name {
+          font-size: 18pt;
+        }
+
+        #skill-grid {
+          grid-template-columns: 120px 1fr;
+          gap: 4px 8px;
+        }
+      }
+
+      /* Print Styles */
+      @media print {
+        body {
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+
+        .sheet {
+          page-break-after: always;
+        }
+
+        .sheet:last-child {
+          page-break-after: avoid;
+        }
+
+        .section {
+          page-break-inside: avoid;
+        }
+
+        .section-element {
+          page-break-inside: avoid;
+        }
+
+        a {
+          color: #2563eb !important;
+        }
+
+        .section-title {
+          background: #e5e7eb !important;
+          -webkit-print-color-adjust: exact;
+        }
+      }
+
+      /* Fix for overflow issues */
+      .sheet {
+        overflow: visible;
+        word-wrap: break-word;
+        hyphens: auto;
+      }
+
+      /* Ensure content doesn't overflow */
+      p,
+      li,
+      div {
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+      }
+
+      /* Prevent widows and orphans */
+      p,
+      li {
+        orphans: 2;
+        widows: 2;
+      }
+    </style>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/js-yaml/4.1.0/js-yaml.min.js"></script>
+  </head>
+
+  <body class="A4">
+    <section class="sheet">
+      <div id="page1">
+        <div id="header">
+          <img
+            src="images/iiitd.png"
+            class="iiitd-logo"
+            alt="IIIT Delhi Logo"
+          />
+          <h1 id="name"></h1>
+          <div id="contact-info">
+            <p id="contact-line1">
+              <strong>Email:</strong>
+              <a id="email"></a> |
+              <strong>Phone:</strong>
+              <a id="contact"></a> |
+              <strong>Location:</strong>
+              <span id="location"></span>
+            </p>
+            <p id="contact-line2">
+              <strong>GitHub:</strong>
+              <a id="github" target="_blank"></a> |
+              <strong>LinkedIn:</strong>
+              <a id="linkedin" target="_blank"></a>
+            </p>
+          </div>
+        </div>
+
+        <div id="professional-summary" class="section">
+          <h3 class="section-title">Professional Summary</h3>
+          <p id="summary-text"></p>
+        </div>
+
+        <div id="education" class="section">
+          <h3 class="section-title">Education</h3>
+        </div>
+
+        <div id="skills" class="section">
+          <h3 class="section-title">Technical Skills</h3>
+          <div id="skill-grid"></div>
+        </div>
+
+        <div id="work-experience" class="section">
+          <h3 class="section-title">Professional Experience</h3>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet">
+      <div id="page2">
+        <div id="projects" class="section">
+          <h3 class="section-title">Projects</h3>
+        </div>
+
+        <div id="certifications" class="section">
+          <h3 class="section-title">Certifications</h3>
+          <ul id="certifications-list"></ul>
+        </div>
+
+        <div id="achievements" class="section">
+          <h3 class="section-title">Awards and Achievements</h3>
+          <ul id="achievements-list"></ul>
+        </div>
+
+        <div id="interests" class="section">
+          <h3 class="section-title">Additional Information</h3>
+          <ul id="interests-list"></ul>
+        </div>
+
+        <div class="ppts">
+          <p>
+            <strong>Declaration:</strong> The above information is correct to
+            the best of my knowledge.
+          </p>
+          <div id="signature-section">
+            <p><strong>Date:</strong> <span id="current-date"></span></p>
+            <p><strong>Signature:</strong> <span id="signature"></span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script type="text/javascript">
+      // Sample data embedded directly since we can't fetch external files
+      const data = {
+        bio: {
+          name: "Bhargav Jani",
+          roll_number: "MT24115",
+          email: "bhargav24115@iiitd.ac.in",
+          location: "New Delhi, India",
+          github: {
+            username: "BHARGAV15008",
+            link: "https://github.com/BHARGAV15008",
+          },
+          linkedin: {
+            username: "Bhargav Jani",
+            link: "https://www.linkedin.com/in/bhargav-jani-77334319b/",
+          },
+          contact: {
+            name: "+91-7984886473",
+            link: "tel:+91-7984886473",
+          },
+        },
+        professional_summary:
+          "M.Tech Computer Science student with 1.5+ years of AI/ML experience specializing in computer vision and deep learning. Proven track record in developing real-time ML applications with 95% accuracy. Skilled in Python, PyTorch, TensorFlow with hands-on experience in full-stack development and cloud deployment.",
+        education: [
+          {
+            institution:
+              "Indraprastha Institute of Information Technology, Delhi",
+            degree: "M.Tech. in Computer Science and Engineering (CSE)",
+            duration: "2024 – 2026",
+            grade: "CGPA: 6.77",
+            relevant_coursework:
+              "Machine Learning, Computer Vision, Data Structures & Algorithms, Database Systems, Software Engineering",
+          },
+          {
+            institution:
+              "Madhuben and Bhanubhai Patel Institute of Technology, Anand, Gujarat",
+            degree: "B.E. in Computer Science and Engineering (CSE)",
+            duration: "2019 – 2023",
+            grade: "CGPA: 8.2",
+            relevant_coursework:
+              "Object Oriented Programming, Web Technology, Artificial Intelligence, Database Management",
+          },
+          {
+            institution: "Jawahar Navodaya Vidyalaya, Bhavnagar",
+            degree: "CBSE Higher Secondary Certificate (HSC)",
+            duration: "2018 – 2019",
+            grade: "Percentage: 69.2%",
+          },
+          {
+            institution: "Jawahar Navodaya Vidyalaya, Bhavnagar",
+            degree: "CBSE Secondary School Certificate (SSC)",
+            duration: "2016 – 2017",
+            grade: "CGPA: 8.0",
+          },
+        ],
+        skills: [
+          {
+            title: "Programming Languages",
+            value: "Python, C/C++, Java, JavaScript, SQL, PHP, Bash",
+          },
+          {
+            title: "Machine Learning & AI",
+            value:
+              "PyTorch, TensorFlow, Keras, Scikit-learn, OpenCV, Computer Vision, Deep Learning",
+          },
+          {
+            title: "Web Technologies",
+            value: "Node.js, ReactJS, HTML/CSS, RESTful APIs, Streamlit",
+          },
+          {
+            title: "Tools & Platforms",
+            value:
+              "Git, Docker, Kubernetes, AWS EC2, Linux, GitLab, Wireshark, Elasticsearch",
+          },
+          {
+            title: "Databases & Other",
+            value:
+              "MySQL, MongoDB, Data Structures & Algorithms, Software Engineering, Cybersecurity Tools",
+          },
+        ],
+        work_experience: [
+          {
+            title: "AI/ML Intern",
+            company: "Scaledge Technology",
+            duration: "Feb 2023 - Oct 2023",
+            bullets: [
+              "Developed computer vision models achieving 95% accuracy in landmark detection using PyTorch and TensorFlow",
+              "Implemented real-time object tracking system processing 30+ FPS video streams with deep_sort algorithm",
+              "Built scalable ML applications deployed on AWS EC2 with Kubernetes, serving 1000+ concurrent users",
+              "Collaborated with 5-member cross-functional team to deliver 3 production-ready ML applications",
+              "Reduced model inference time by 40% through optimization techniques and efficient architecture design",
+            ],
+            tech_stack:
+              "Machine Learning, Computer Vision, Python, PyTorch, TensorFlow, Keras, AWS EC2, Kubernetes, Linux",
+          },
+          {
+            title: "AI/ML Intern",
+            company: "Infotech",
+            duration: "Mar 2022 - Apr 2022",
+            bullets: [
+              "Completed intensive machine learning training program with hands-on project development",
+              "Implemented classification algorithms achieving 88% accuracy on real-world datasets",
+              "Developed data preprocessing pipelines using NumPy and Pandas for efficient model training",
+              "Gained proficiency in deep learning frameworks and statistical modeling techniques",
+            ],
+            tech_stack:
+              "Machine Learning, Python, NumPy, Pandas, Matplotlib, PyTorch, Scikit-learn, Google Colab",
+          },
+        ],
+        projects: [
+          {
+            title: "Google Landmark Detection System",
+            subtitle: "Computer Vision Project",
+            duration: "Feb 2023 - Apr 2023",
+            team_size: 2,
+            links: [
+              {
+                name: "GitLab Repository",
+                link: "https://gitlab.com/scaledge_training/interns-2023/bhargav-babubhai-jani/google-landmark-detection",
+              },
+            ],
+            bullets: [
+              "Built AI-powered landmark recognition system with 95% accuracy using deep learning and computer vision",
+              "Implemented 3 detection approaches: reverse image search, feature matching, and CNN-based classification",
+              "Deployed scalable solution on AWS EC2 with Kubernetes for high availability and load handling",
+              "Integrated with Google Photos API and Maps API for enhanced user experience and landmark information",
+            ],
+            tech_stack:
+              "Python, PyTorch, Computer Vision, Deep Learning, Streamlit, Kubernetes, AWS EC2, REST APIs",
+          },
+          {
+            title: "Real-time Object Annotation Tool",
+            subtitle: "Production ML System",
+            duration: "Jul 2023 - Oct 2023",
+            team_size: 3,
+            links: [
+              {
+                name: "GitLab Repository",
+                link: "https://gitlab.com/scaledge_training/interns-2023/projects_interns/inhouse-annotation-tool/annotation-tool",
+              },
+            ],
+            bullets: [
+              "Developed production-grade annotation system using deep_sort for real-time object tracking in video streams",
+              "Automated data labeling process, reducing manual annotation time by 70% for training datasets",
+              "Generated structured JSON/Excel outputs with temporal object data for downstream ML model training",
+              "Implemented robust frame-by-frame analysis pipeline processing 500+ hours of video data",
+            ],
+            tech_stack:
+              "Deep Learning, PyTorch, TensorFlow, Computer Vision, Python, Streamlit, deep_sort, librosa",
+          },
+          {
+            title: "Interactive Crime Reporting Platform",
+            subtitle: "Full-Stack Web Application",
+            duration: "Jun 2024",
+            team_size: 3,
+            links: [
+              {
+                name: "GitHub Repository",
+                link: "https://github.com/Odoo-Hackathon/Interactive-map-application-for-real-time-crime-reporting",
+              },
+            ],
+            bullets: [
+              "Built real-time crime reporting web application with interactive mapping using ReactJS and Node.js",
+              "Implemented geolocation-based incident tracking with 99.9% uptime and sub-second response times",
+              "Integrated machine learning algorithms for crime pattern analysis and predictive insights",
+              "Won hackathon recognition for innovative approach to public safety technology",
+            ],
+            tech_stack:
+              "ReactJS, Node.js, Python, Machine Learning, Computer Vision, RESTful APIs, MongoDB",
+          },
+        ],
+        certifications: [
+          "Google Cloud Professional Machine Learning Engineer (In Progress)",
+          "AWS Machine Learning Specialty (In Progress)",
+          "Deep Learning Specialization - Coursera (Completed)",
+        ],
+        achievements: [
+          "<strong>Dean's List Award</strong> for Academic Excellence 2021 - Top 10% of class",
+          "<strong>99.87th Percentile</strong> in JEE Main 2019 - Ranked in top 0.2% nationwide",
+          "<strong>Hackathon Winner</strong> - Interactive Crime Reporting Platform, Jun 2024",
+          "<strong>Gold Medal</strong> in Intraschool Mathematics Olympiad 2018",
+          "<strong>Distinction Grade</strong> in Trinity Rock & Pop Vocals Grade 3 examination 2015",
+        ],
+        interests: [
+          "<strong>Technology:</strong> Artificial Intelligence, Machine Learning, Emerging Technologies",
+          "<strong>Sports:</strong> Basketball, Cricket, Chess, Martial Arts",
+          "<strong>Travel:</strong> Adventure Tourism, Historical Sites, Cultural Exploration",
+          "<strong>Learning:</strong> Cybersecurity, Blockchain Technology, Space Science",
+        ],
+      };
+
+      // Header Information
+      document.getElementById("name").innerHTML = data.bio.name;
+
+      const emailNode = document.getElementById("email");
+      emailNode.innerHTML = data.bio.email;
+      emailNode.href = `mailto:${data.bio.email}`;
+
+      const githubNode = document.getElementById("github");
+      githubNode.innerHTML = `@${data.bio.github.username}`;
+      githubNode.href = data.bio.github.link;
+
+      const linkedinNode = document.getElementById("linkedin");
+      linkedinNode.innerHTML = `@${data.bio.linkedin.username}`;
+      linkedinNode.href = data.bio.linkedin.link;
+
+      const contactNode = document.getElementById("contact");
+      contactNode.innerHTML = data.bio.contact.name;
+      contactNode.href = data.bio.contact.link;
+
+      const locationNode = document.getElementById("location");
+      locationNode.innerHTML = data.bio.location;
+
+      // Professional Summary
+      if (data.professional_summary) {
+        document.getElementById("summary-text").innerHTML =
+          data.professional_summary;
+      }
+
+      // Education
+      const educationNode = document.getElementById("education");
+      let eduHTML = "";
+      data.education.forEach((item) => {
+        eduHTML += `<div class="section-element">
+            <div class="left">
+              <p><strong>${item.institution}</strong></p>
+              <p>${item.degree}</p>
+              <p>${item.duration}</p>
+              ${
+                item.relevant_coursework
+                  ? `<p><em>Relevant Coursework:</em> ${item.relevant_coursework}</p>`
+                  : ""
+              }
+            </div>
+            <div class="right">
+              <p><strong>${item.grade.split(":")[0]}:</strong> ${
+          item.grade.split(":")[1]
+        }</p>
+            </div>
+          </div>`;
+      });
+      educationNode.innerHTML += eduHTML;
+
+      // Skills
+      const skillsNode = document.getElementById("skill-grid");
+      let skillsHTML = "";
+      data.skills.forEach((item) => {
+        skillsHTML += `<div class='grid-row'>
+            <div class='grid-item skill-category'><strong>${item.title}:</strong></div>
+            <div class='grid-item skill-list'>${item.value}</div>
+          </div>`;
+      });
+      skillsNode.innerHTML = skillsHTML;
+
+      // Work Experience
+      const workNode = document.getElementById("work-experience");
+      let workHTML = "";
+      data.work_experience.forEach((item) => {
+        let workBullets = "";
+        item.bullets.forEach((bullet) => {
+          workBullets += `<li>${bullet}</li>`;
+        });
+
+        let techStack = "";
+        if (item.tech_stack) {
+          techStack = `<li><strong class='underline'>Tech Stack:</strong> ${item.tech_stack}</li>`;
+        }
+
+        workHTML += `<div class="section-element">
+            <div class="heading">
+              <div class="left">
+                <p><strong>${item.title}</strong></p>
+                <p><em>${item.company}</em></p>
+              </div>
+              <div class="right">
+                <p><strong>${item.duration}</strong></p>
+              </div>
+            </div>
+            <ul>
+              ${techStack}
+              ${workBullets}
+            </ul>
+          </div>`;
+      });
+      workNode.innerHTML += workHTML;
+
+      // Projects
+      const projectNode = document.getElementById("projects");
+      let projectHTML = "";
+      data.projects.forEach((item) => {
+        let projectLinks = "";
+        if (item.links) {
+          item.links.forEach((link) => {
+            projectLinks += ` | <a href='${link.link}' target='_blank'>${
+              link.name.split(" ")[0]
+            }</a>`;
+          });
+        }
+
+        let projectBullets = "";
+        item.bullets.forEach((bullet) => {
+          projectBullets += `<li>${bullet}</li>`;
+        });
+
+        let techStack = "";
+        if (item.tech_stack) {
+          techStack = `<li><strong class="underline">Tech Stack:</strong> ${item.tech_stack}</li>`;
+        }
+
+        projectHTML += `<div class="section-element">
+            <div class="heading">
+              <div class="left">
+                <p><strong>${item.title}</strong>${projectLinks}</p>
+                <p><em>${item.subtitle}</em></p>
+              </div>
+              <div class="right">
+                <p><strong>${item.duration}</strong></p>
+                <p>${
+                  item.team_size === 1
+                    ? "Individual Project"
+                    : "Team Size: " + item.team_size
+                }</p>
+              </div>
+            </div>
+            <ul>
+              ${techStack}
+              ${projectBullets}
+            </ul>
+          </div>`;
+      });
+      projectNode.innerHTML += projectHTML;
+
+      // Certifications
+      if (data.certifications) {
+        const certificationsNode = document.getElementById(
+          "certifications-list"
+        );
+        let certificationsHTML = "";
+        data.certifications.forEach((cert) => {
+          certificationsHTML += `<li>${cert}</li>`;
+        });
+        certificationsNode.innerHTML = certificationsHTML;
+      }
+
+      // Achievements
+      if (data.achievements) {
+        const achievementsNode = document.getElementById("achievements-list");
+        let achievementsHTML = "";
+        data.achievements.forEach((achievement) => {
+          achievementsHTML += `<li>${achievement}</li>`;
+        });
+        achievementsNode.innerHTML = achievementsHTML;
+      }
+
+      // Interests
+      const interestsNode = document.getElementById("interests-list");
+      let interestsHTML = "";
+      data.interests.forEach((interest) => {
+        interestsHTML += `<li>${interest}</li>`;
+      });
+      interestsNode.innerHTML = interestsHTML;
+
+      // Signature and Date
+      document.getElementById("signature").innerHTML = data.bio.name;
+      document.getElementById("current-date").innerHTML =
+        new Date().toLocaleDateString("en-GB");
+    </script>
+  </body>
+</html>

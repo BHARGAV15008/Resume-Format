@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Bhargav Jani - Professional Resume</title>
+    <link type="text/css" media="screen" rel="stylesheet" href="styles.css" />
+    <link type="text/css" media="print" rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/normalize/7.0.0/normalize.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/paper-css/0.4.1/paper.css"
+    />
+    <style>
+      @page {
+        size: A4;
+        margin: 0.4in;
+      }
+
+      body {
+        background: linear-gradient(135deg, #e0e7ff 0%, #f1f5f9 100%);
+      }
+
+      /* Inline critical styles for PDF generation with automatic pagination */
+      .sheet {
+        overflow: visible;
+        position: relative;
+      }
+
+      .section {
+        page-break-inside: avoid;
+        break-inside: avoid;
+        margin-bottom: 8px;
+      }
+
+      .section-title {
+        page-break-after: avoid;
+        break-after: avoid;
+      }
+
+      .section-element {
+        page-break-inside: avoid;
+        break-inside: avoid;
+        margin-bottom: 4px;
+      }
+
+      #work-experience .section-element,
+      #projects .section-element {
+        page-break-inside: avoid;
+        break-inside: avoid;
+        margin-bottom: 5px;
+      }
+
+      .heading {
+        page-break-after: avoid;
+        break-after: avoid;
+      }
+
+      li {
+        page-break-inside: avoid;
+        break-inside: avoid;
+      }
+    </style>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/js-yaml/4.1.0/js-yaml.min.js"></script>
+  </head>
+
+  <body class="A4">
+    <section class="sheet padding-10mm">
+      <div id="resume-content">
+        <div id="header">
+          <h1 id="name"></h1>
+          <div id="contact-info">
+            <p id="contact-line1">
+              <strong>Email:</strong>
+              <a id="email"></a> |
+              <!-- <strong>Phone:</strong>
+              <a id="contact"></a> |
+              <strong>Location:</strong>
+              <span id="location"></span> -->
+            </p>
+            <p id="contact-line2">
+              <strong>GitHub:</strong>
+              <a id="github" target="_blank"></a> |
+              <strong>LinkedIn:</strong>
+              <a id="linkedin" target="_blank"></a>
+            </p>
+          </div>
+        </div>
+
+        <div id="education" class="section">
+          <h3 class="section-title">Education</h3>
+        </div>
+
+        <div id="skills" class="section">
+          <h3 class="section-title">Technical Skills</h3>
+          <div id="skill-grid"></div>
+        </div>
+
+        <div id="work-experience" class="section">
+          <h3 class="section-title">Professional Experience</h3>
+        </div>
+
+        <div id="projects" class="section">
+          <h3 class="section-title">Projects</h3>
+        </div>
+
+        <!-- <div id="certifications" class="section">
+          <h3 class="section-title">Certifications</h3>
+          <ul id="certifications-list"></ul>
+        </div> -->
+
+        <div id="leadership" class="section">
+          <h3 class="section-title">Leadership & Responsibilities</h3>
+          <ul id="leadership-list"></ul>
+        </div>
+
+        <div id="achievements" class="section">
+          <h3 class="section-title">Awards and Achievements</h3>
+          <ul id="achievements-list"></ul>
+        </div>
+
+        <div id="interests" class="section">
+          <h3 class="section-title">Additional Information & Interests</h3>
+          <ul id="interests-list"></ul>
+        </div>
+
+        <div class="ppts">
+          <p>
+            <strong>Declaration:</strong> <span id="declaration-text"></span>
+          </p>
+          <div id="signature-section">
+            <p><strong>Date:</strong> <span id="current-date"></span></p>
+            <p><strong>Signature:</strong> <span id="signature"></span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+
+  <script type="text/javascript">
+    $.get("data.yaml", function (text) {
+      const data = jsyaml.load(text);
+      console.log(data);
+
+      // Header Information
+      document.getElementById("name").innerHTML = data.bio.name;
+
+      const emailNode = document.getElementById("email");
+      emailNode.innerHTML = data.bio.email;
+      emailNode.href = `mailto:${data.bio.email}`;
+
+      const githubNode = document.getElementById("github");
+      githubNode.innerHTML = `@${data.bio.github.username}`;
+      githubNode.href = data.bio.github.link;
+
+      const linkedinNode = document.getElementById("linkedin");
+      linkedinNode.innerHTML = `@${data.bio.linkedin.username}`;
+      linkedinNode.href = data.bio.linkedin.link;
+
+      // Education
+      const educationNode = document.getElementById("education");
+      let eduHTML = "";
+      data.education.forEach((item) => {
+        eduHTML += `<div class="section-element">
+            <div class="left">
+              <p><strong>${item.institution}</strong></p>
+              <p>${item.degree}</p>
+              <p>${item.duration}</p>
+              ${
+                item.relevant_coursework
+                  ? `<p><em>Relevant Coursework:</em> ${item.relevant_coursework}</p>`
+                  : ""
+              }
+            </div>
+            <div class="right">
+              <p><strong>${item.grade.split(":")[0]}:</strong> ${
+                item.grade.split(":")[1]
+              }</p>
+            </div>
+          </div>`;
+      });
+      educationNode.innerHTML += eduHTML;
+
+      // Skills with Individual Ratings
+      const skillsNode = document.getElementById("skill-grid");
+      let skillsHTML = "";
+      data.skills.forEach((category) => {
+        skillsHTML += `<div class="skill-category-section">`;
+        skillsHTML += `<div class="skill-category"><strong>${category.title}</strong></div>`;
+        skillsHTML += `<div class="skill-items-container">`;
+
+        if (category.items) {
+          category.items.forEach((skill) => {
+            const rating = skill.rating || 0;
+            const maxRating = 5;
+
+            // Create rating dots
+            let ratingDots = '<div class="skill-item-rating">';
+            for (let i = 0; i < maxRating; i++) {
+              const filledClass = i < rating ? "filled" : "";
+              ratingDots += `<span class="skill-rating-dot ${filledClass}"></span>`;
+            }
+            ratingDots += "</div>";
+
+            skillsHTML += `<div class="skill-item">
+              <span class="skill-item-name">${skill.name}</span>
+              ${ratingDots}
+            </div>`;
+          });
+        }
+
+        skillsHTML += `</div></div>`;
+      });
+      skillsNode.innerHTML = skillsHTML;
+
+      // Work Experience
+      const workNode = document.getElementById("work-experience");
+      let workHTML = "";
+      data.work_experience.forEach((item) => {
+        let workBullets = "";
+        item.bullets.forEach((bullet) => {
+          workBullets += `<li>${bullet}</li>`;
+        });
+
+        let techStack = "";
+        if (item.tech_stack) {
+          techStack = `<li><strong class='underline'>Tech Stack:</strong> ${item.tech_stack}</li>`;
+        }
+
+        workHTML += `<div class="section-element">
+            <div class="heading">
+              <div class="left">
+                <p><strong>${item.title}</strong></p>
+                <p><em>${item.subtitle}</em></p>
+              </div>
+              <div class="right">
+                <p><strong>${item.duration}</strong></p>
+              </div>
+            </div>
+            <ul>
+              ${techStack}
+              ${workBullets}
+            </ul>
+          </div>`;
+      });
+      workNode.innerHTML += workHTML;
+
+      // Projects
+      const projectNode = document.getElementById("projects");
+      let projectHTML = "";
+      data.projects.forEach((item) => {
+        let projectLinks = "";
+        if (item.links) {
+          item.links.forEach((link) => {
+            projectLinks += ` | <a href='${link.link}' target='_blank'>${
+              link.name.split(" ")[0]
+            }</a>`;
+          });
+        }
+
+        let projectBullets = "";
+        item.bullets.forEach((bullet) => {
+          projectBullets += `<li>${bullet}</li>`;
+        });
+
+        let techStack = "";
+        if (item.tech_stack) {
+          techStack = `<li><strong class="underline">Tech Stack:</strong> ${item.tech_stack}</li>`;
+        }
+
+        projectHTML += `<div class="section-element">
+            <div class="heading">
+              <div class="left">
+                <p><strong>${item.title}</strong>${projectLinks}</p>
+                <p><em>${item.subtitle}</em></p>
+              </div>
+              <div class="right">
+                <p><strong>${item.duration}</strong></p>
+                <p>${
+                  item.team_size === 1
+                    ? "Individual Project"
+                    : "Team Size: " + item.team_size
+                }</p>
+              </div>
+            </div>
+            <ul>
+              ${techStack}
+              ${projectBullets}
+            </ul>
+          </div>`;
+      });
+      projectNode.innerHTML += projectHTML;
+
+      // // Certifications
+      // if (data.certifications) {
+      //   const certificationsNode = document.getElementById(
+      //     "certifications-list"
+      //   );
+      //   let certificationsHTML = "";
+      //   data.certifications.forEach((cert) => {
+      //     certificationsHTML += `<li>${cert}</li>`;
+      //   });
+      //   certificationsNode.innerHTML = certificationsHTML;
+      // }
+
+      // Leadership & Responsibilities
+      if (data.leadership) {
+        const leadershipNode = document.getElementById("leadership-list");
+        let leadershipHTML = "";
+        data.leadership.forEach((item) => {
+          leadershipHTML += `<li>${item.position} - ${item.duration}</li>`;
+        });
+        leadershipNode.innerHTML = leadershipHTML;
+      }
+
+      // Achievements
+      if (data.achievements) {
+        const achievementsNode = document.getElementById("achievements-list");
+        let achievementsHTML = "";
+        data.achievements.forEach((achievement) => {
+          achievementsHTML += `<li>${achievement}</li>`;
+        });
+        achievementsNode.innerHTML = achievementsHTML;
+      }
+
+      // Interests
+      if (data.interests) {
+        const interestsNode = document.getElementById("interests-list");
+        let interestsHTML = "";
+        data.interests.forEach((interest) => {
+          interestsHTML += `<li>${interest}</li>`;
+        });
+        interestsNode.innerHTML = interestsHTML;
+      }
+
+      // Declaration text
+      const declarationText =
+        data.declaration ||
+        "The above information is correct to the best of my knowledge.";
+      document.getElementById("declaration-text").innerHTML = declarationText;
+
+      // Signature and Date
+      document.getElementById("signature").innerHTML = data.bio.name;
+      document.getElementById("current-date").innerHTML =
+        new Date().toLocaleDateString("en-GB");
+    });
+  </script>
+</html>

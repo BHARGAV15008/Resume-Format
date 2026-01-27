@@ -1,7 +1,21 @@
-@import url("https://fonts.googleapis.com/css2?family=Source+Sans+Pro:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700;1,900&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --primary-color: #1a1a2e;
+  --secondary-color: #0f4c75;
+  --accent-color: #3282b8;
+  --text-dark: #1a1a2e;
+  --text-medium: #495057;
+  --text-light: #6c757d;
+  --border-color: #dee2e6;
+  --bg-light: #f8f9fa;
+  --section-bg: #ffffff;
+  --accent-gradient: linear-gradient(135deg, #0f4c75 0%, #3282b8 100%);
+  --header-gradient: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+}
 
 * {
-  font-family: "Source Sans Pro" !important;
+  font-family: "Inter", sans-serif !important;
   padding: 0;
   margin: 0;
   box-sizing: border-box;
@@ -9,12 +23,12 @@
 
 /* Page Layout with proper sizing */
 .sheet {
-  overflow: hidden;
+  overflow: visible;
   position: relative;
-}
+  background: #ffffff;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);\n  border: 1px solid var(--border-color);\n}
 
-#page1,
-#page2 {
+#resume-content {
   height: 100%;
   width: 100%;
   display: flex;
@@ -43,83 +57,135 @@ table,
 th,
 td {
   font-size: 10pt;
-  line-height: 1.5;
+  line-height: 1.6;
+  color: var(--text-dark);
 }
 
 a {
-  color: #2563eb;
+  color: var(--secondary-color);
   text-decoration: none;
+  font-weight: 500;
+  transition: all 0.2s ease;
 }
 
 a:hover {
+  color: var(--primary-color);
   text-decoration: underline;
 }
 
 strong {
   font-weight: 600 !important;
+  color: var(--text-dark);
 }
 
-/* Header Section - Reduced spacing */
+/* Header Section - Clean Modern Canva Style */
 #header {
-  width: 100%;
+  width: calc(100% + 20mm);
+  margin-left: -10mm;
+  margin-right: -10mm;
+  margin-top: -10mm;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  margin-bottom: 10px;
-  padding: 5px 0;
+  margin-bottom: 20px;
+  padding: 24px 10mm 20px 10mm;
+  background: var(--header-gradient);
+  position: relative;
+}
+
+#header::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: var(--accent-color);
+  border-radius: 2px;
 }
 
 #name {
+  font-family: "Poppins", sans-serif !important;
   text-transform: uppercase;
   font-weight: 700 !important;
-  font-size: 20pt;
-  margin-bottom: 5px;
-  color: #1f2937;
+  font-size: 30pt;
+  margin-bottom: 8px;
+  color: #ffffff;
+  letter-spacing: 3px;
+  text-align: center;
 }
 
 #contact-info {
   text-align: center;
-  line-height: 1.3;
+  line-height: 1.5;
+  color: #e2e8f0;
 }
 
 #contact-line1,
 #contact-line2 {
-  font-size: 9pt;
-  margin: 1px 0;
+  font-size: 10pt;
+  margin: 3px 0;
+  font-weight: 400;
 }
 
-/* IIITD Logo - Adjusted position */
-.iiitd-logo {
-  position: absolute;
-  display: block;
-  top: 15px;
-  right: 15px;
-  width: 70px;
-  height: auto;
-  z-index: 10;
+#contact-info strong {
+  color: #ffffff;
+  font-weight: 600 !important;
 }
 
-/* Section Styling - Reduced margins */
+#contact-info a {
+  color: #93c5fd;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+#contact-info a:hover {
+  color: #dbeafe;
+  text-decoration: none;
+}
+
+/* Section Styling - Optimized for automatic pagination */
 .section {
   width: 100%;
   display: flex;
   flex-direction: column;
-  margin-bottom: 12px;
-  margin-top: 12px;
+  margin-bottom: 10px;
+  margin-top: 8px;
   page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+/* First section should have less top margin */
+#header + .section {
+  margin-top: 6px;
+}
+
+/* Ensure section titles stay with their content */
+.section-title {
+  page-break-after: avoid;
+  break-after: avoid;
 }
 
 .section-title {
-  font-size: 10pt;
-  font-weight: 700 !important;
+  font-family: "Poppins", sans-serif !important;
+  font-size: 14pt;
+  font-weight: 600 !important;
   text-transform: uppercase;
   width: 100%;
-  background: linear-gradient(135deg, #e5e7eb 0%, #d1d5db 100%);
-  padding: 4px 6px !important;
-  margin-bottom: 5px !important;
-  border-left: 3px solid #2563eb;
-  color: #1f2937;
+  padding: 0 0 8px 0 !important;
+  margin-bottom: 12px !important;
+  border-bottom: 2px solid var(--primary-color);
+  color: var(--primary-color);
+  letter-spacing: 2px;
+  position: relative;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.section-title::after {
+  content: none;
 }
 
 .section-element {
@@ -128,27 +194,59 @@ strong {
   display: flex;
   flex-direction: column;
   page-break-inside: avoid;
+  break-inside: avoid;
 }
 
-/* Professional Summary - Reduced spacing */
+/* Professional Summary - Premium Executive Card */
 #professional-summary {
-  margin-bottom: 10px;
+  margin-bottom: 16px;
 }
 
 #summary-text {
-  font-size: 9.5pt;
-  line-height: 1.3;
+  font-size: 11pt;
+  line-height: 1.8;
   text-align: justify;
-  margin: 0 6px;
-  color: #374151;
+  margin: 0;
+  padding: 14px 16px;
+  color: var(--text-medium);
+  background: var(--section-bg);
+  border-left: 5px solid var(--secondary-color);
+  border-radius: 6px;
+  font-weight: 400;
+  font-style: italic;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  position: relative;
 }
 
-/* Education Section - Compact layout */
+#summary-text::before {
+  content: '\201C';
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 32pt;
+  color: var(--secondary-color);
+  opacity: 0.15;
+  font-family: Georgia, serif;
+  line-height: 0;
+}
+
+/* Education Section - Minimal Clean Layout */
 #education .section-element {
   flex-direction: row;
   justify-content: space-between;
-  margin-bottom: 5px;
+  margin-bottom: 14px;
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
   align-items: flex-start;
+  transition: none;
+  border: none;
+  border-left: 3px solid transparent;
+  padding-left: 12px;
+}
+
+#education .section-element:hover {
+  border-left-color: var(--accent-color);
 }
 
 .left,
@@ -170,53 +268,134 @@ strong {
 .left p,
 .right p {
   margin: 0.5px 0 !important;
-  font-size: 9pt;
+  font-size: 10pt;
+  color: var(--text-medium);
 }
 
 .right p {
   text-align: right;
+  font-weight: 500;
 }
 
 .left p:first-child {
-  font-weight: 600;
-  color: #1f2937;
-  font-size: 9.5pt;
+  font-family: "Poppins", sans-serif !important;
+  font-weight: 700;
+  color: var(--primary-color);
+  font-size: 11pt;
 }
 
-/* Skills Section - Compact grid */
+/* Skills Section - Clean Grid Layout */
 #skill-grid {
-  width: 98%;
-  margin: 5px auto;
-  display: grid;
-  grid-template-columns: 140px auto;
-  gap: 6px 10px;
-  font-size: 9pt;
+  width: 100%;
+  margin: 12px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+  box-shadow: none;
 }
 
-.grid-row {
-  display: contents;
+.skill-category-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
 
-.skill-category {
+.skill-category-title {
+  font-family: "Poppins", sans-serif !important;
   font-weight: 600;
-  color: #1f2937;
-  align-self: start;
+  color: var(--primary-color);
+  font-size: 11pt;
+  margin: 0 !important;
+  padding: 0 0 6px 0 !important;
+  border-bottom: 1px solid var(--border-color);
+  text-transform: none;
+  letter-spacing: 0.5px;
 }
 
-.skill-list {
-  line-height: 1.3;
-  text-align: justify;
+.skills-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px 18px;
 }
 
-/* Work Experience and Projects - Compact layout */
+.skill-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.skill-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 3px;
+}
+
+.skill-name {
+  font-size: 10pt;
+  font-weight: 600;
+  color: var(--text-dark);
+  font-family: "Inter", sans-serif;
+}
+
+.skill-percentage {
+  font-size: 9pt;
+  font-weight: 600;
+  color: var(--accent-color);
+  font-family: "Poppins", sans-serif;
+}
+
+.skill-bar-container {
+  width: 100%;
+  height: 6px;
+  background: var(--bg-light);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.skill-bar-fill {
+  height: 100%;
+  background: var(--accent-color);
+  border-radius: 10px;
+  transition: width 1s ease-in-out;
+  position: relative;
+}
+
+.skill-bar-fill::after {
+  content: none;
+}
+
+/* Work Experience and Projects - Clean Minimal Design */
 #work-experience .section-element,
 #projects .section-element {
   flex-direction: column;
-  width: 98%;
-  margin: 5px auto;
-  border-left: 2px solid #e5e7eb;
-  padding-left: 8px;
+  width: 100%;
+  margin: 12px 0;
+  padding: 0 0 0 16px;
+  background: transparent;
+  border-left: 3px solid var(--accent-color);
+  border-radius: 0;
   page-break-inside: avoid;
+  break-inside: avoid;
+  transition: border-color 0.2s ease;
+  box-shadow: none;
+  position: relative;
+}
+
+#work-experience .section-element:hover,
+#projects .section-element:hover {
+  background: transparent;
+  box-shadow: none;
+  border-left-color: var(--primary-color);
+  transform: none;
+}
+
+#work-experience .section-element::before,
+#projects .section-element::before {
+  content: none;
 }
 
 .heading {
@@ -239,81 +418,262 @@ strong {
 }
 
 .heading .left p:first-child {
-  font-weight: 600;
-  color: #1f2937;
-  font-size: 9.5pt;
+  font-weight: 700;
+  color: var(--primary-color);
+  font-size: 11.5pt;
+  font-family: "Poppins", sans-serif !important;
+  margin-bottom: 3px !important;
+  line-height: 1.3;
 }
 
 .heading .left p:nth-child(2) {
   font-style: italic;
-  color: #4b5563;
-  font-size: 9pt;
+  color: var(--text-medium);
+  font-size: 10.5pt;
+  font-weight: 500;
+  line-height: 1.4;
 }
 
 .heading .right p {
   font-weight: 600;
-  color: #4b5563;
-  font-size: 9pt;
+  color: var(--secondary-color);
+  font-size: 10pt;
   text-align: right;
+  line-height: 1.4;
 }
 
-/* Lists - Compact spacing */
+.heading .right p:first-child {
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+/* Lists - Premium Professional Styling */
 ul {
-  width: 98%;
-  margin: 2px auto;
-  list-style: disc;
-  list-style-position: inside;
-  text-indent: -15px;
-  margin-left: 17px;
+  width: 100%;
+  margin: 6px 0;
+  list-style: none;
+  padding-left: 0;
 }
 
 li {
-  margin: 2px 0;
-  line-height: 1.2;
+  margin: 5px 0;
+  line-height: 1.7;
   text-align: justify;
-  font-size: 9pt;
+  font-size: 10.5pt;
+  color: var(--text-dark);
+  padding-left: 22px;
+  position: relative;
 }
 
-ul li::marker {
-  font-size: 0.8em;
-  color: #6b7280;
+li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: var(--secondary-color);
+  font-weight: 900;
+  font-size: 12pt;
+  top: -1px;
 }
 
 .underline {
-  text-decoration: underline;
-  color: #1f2937;
+  color: var(--primary-color);
+  font-weight: 700;
+  border-bottom: 2.5px solid var(--secondary-color);
+  padding-bottom: 2px;
+  display: inline-block;
+  text-decoration: none;
 }
 
-/* Certifications, Achievements, and Interests - Compact lists */
-#certifications-list,
+/* Skill Item Hover Effects */
+.skill-item {
+  transition: transform 0.2s ease;
+}
+
+.skill-item:hover {
+  transform: translateX(3px);
+}
+
+.skill-item:hover .skill-name {
+  color: var(--secondary-color);
+}
+
+/* Certifications Section - Clean Minimal Layout */
+#certifications-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin: 10px 0;
+}
+
+.certification-card {
+  display: flex;
+  gap: 10px;
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+  border-left: 3px solid var(--accent-color);
+  padding-left: 12px;
+  box-shadow: none;
+  transition: border-color 0.2s ease;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+.certification-card:hover {
+  background: transparent;
+  box-shadow: none;
+  border-left-color: var(--primary-color);
+  transform: none;
+}
+
+.certification-card.completed {
+  border-left-color: #10b981;
+}
+
+.certification-card.in-progress {
+  border-left-color: #f59e0b;
+}
+
+.cert-icon {
+  font-size: 20pt;
+  line-height: 1;
+  display: flex;
+  align-items: flex-start;
+  padding-top: 2px;
+}
+
+.cert-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.cert-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.cert-name {
+  font-family: "Poppins", sans-serif !important;
+  font-size: 10.5pt;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.3;
+}
+
+.cert-status {
+  font-size: 8pt;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 12px;
+  white-space: nowrap;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.cert-status.completed {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.cert-status.in-progress {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.cert-issuer {
+  font-size: 9.5pt;
+  color: var(--text-medium);
+  font-weight: 500;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-style: italic;
+}
+
+.cert-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 4px;
+}
+
+.cert-date {
+  font-size: 9pt;
+  color: var(--text-light);
+  font-weight: 500;
+}
+
+.credential-link {
+  font-size: 9pt;
+  color: var(--secondary-color);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.credential-link:hover {
+  color: var(--primary-color);
+  text-decoration: underline;
+}
+
+/* Achievements, Interests, Leadership - Professional styling */
 #achievements-list,
-#interests-list {
-  text-indent: -12px;
-  margin-left: 15px;
+#interests-list,
+#leadership-list {
+  padding: 12px 16px;
+  background: var(--bg-light);
+  border-radius: 6px;
+  margin: 8px 0;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
 }
 
 #certifications-list li,
 #achievements-list li,
-#interests-list li {
-  margin: 1px 0;
-  line-height: 1.2;
+#interests-list li,
+#leadership-list li {
+  margin: 7px 0;
+  line-height: 1.7;
+  font-size: 10.5pt;
 }
 
-/* Signature Section - Compact */
+/* Signature Section - Premium styling */
 .ppts {
-  margin-top: 10px;
-  padding: 5px 0;
-  border-top: 1px solid #e5e7eb;
+  margin-top: 18px;
+  padding: 14px 16px;
+  background: var(--section-bg);
+  border-radius: 6px;
+  border-top: 4px solid var(--secondary-color);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.ppts p {
+  margin-bottom: 10px !important;
+  font-size: 10.5pt;
+  color: var(--text-dark);
 }
 
 #signature-section {
   display: flex;
   justify-content: space-between;
-  margin-top: 5px;
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border-color);
 }
 
 #signature-section p {
-  font-size: 9pt;
+  font-size: 10.5pt;
+  color: var(--text-dark);
+  font-weight: 600;
+}
+
+#signature-section strong {
+  color: var(--primary-color);
+  font-weight: 700;
 }
 
 /* Page break controls */
@@ -327,23 +687,20 @@ ul li::marker {
 
 /* Responsive Design */
 @media screen and (max-width: 8.27in) {
-  .iiitd-logo {
-    width: 60px;
-    top: 10px;
-    right: 10px;
-  }
-
   #name {
-    font-size: 18pt;
+    font-size: 22pt;
   }
 
-  #skill-grid {
-    grid-template-columns: 130px auto;
-    gap: 5px 8px;
+  .skills-container {
+    grid-template-columns: 1fr;
+  }
+
+  #certifications-container {
+    grid-template-columns: 1fr;
   }
 }
 
-/* Print Styles - Critical for PDF output */
+/* Print Styles - Critical for PDF output with automatic pagination */
 @media print {
   @page {
     size: A4;
@@ -356,35 +713,92 @@ ul li::marker {
   }
 
   .sheet {
-    page-break-after: always;
+    overflow: visible;
+    page-break-after: auto;
   }
 
   .sheet:last-child {
     page-break-after: avoid;
   }
 
+  /* Ensure sections don't break in the middle */
   .section {
     page-break-inside: avoid;
+    break-inside: avoid;
     margin-bottom: 6px;
   }
 
+  /* Keep section titles with their content */
+  .section-title {
+    page-break-after: avoid;
+    break-after: avoid;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  /* Prevent breaking individual items */
   .section-element {
     page-break-inside: avoid;
+    break-inside: avoid;
     margin-bottom: 3px;
   }
 
   #work-experience .section-element,
   #projects .section-element {
     page-break-inside: avoid;
+    break-inside: avoid;
   }
 
-  a {
+  /* Keep list items together when possible */
+  li {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  /* Keep headings with their content */
+  .heading {
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+
+  /* Skill bars print styling */
+  .skill-bar-fill {\n    background: var(--accent-gradient) !important;\n    -webkit-print-color-adjust: exact;\n    print-color-adjust: exact;\n  }\n\n  .skill-bar-container {\n    background: #e2e8f0 !important;\n    -webkit-print-color-adjust: exact;\n    print-color-adjust: exact;\n  }\n\n  .skills-container {\n    grid-template-columns: repeat(2, 1fr);\n  }\n\n  a {
     color: #2563eb !important;
   }
 
-  .section-title {
-    background: #e5e7eb !important;
+  /* Maintain header styling in print */
+  #header {
+    background: var(--header-gradient) !important;
     -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  #header::after {
+    background: var(--accent-gradient) !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  #name {
+    color: #ffffff !important;
+  }
+
+  #contact-info,
+  #contact-info a {
+    color: #e2e8f0 !important;
+  }
+
+  .section-title {
+    border-bottom-color: var(--secondary-color) !important;
+    color: var(--primary-color) !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .section-title::after {
+    background: var(--primary-color) !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 
   /* Prevent widows and orphans */

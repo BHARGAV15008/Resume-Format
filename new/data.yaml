@@ -1,0 +1,225 @@
+# BIO
+bio:
+  name: Bhargav Jani
+  roll_number: MT24115
+  email: bhargav24115@iiitd.ac.in
+  location: "New Delhi, India"
+  github:
+    username: BHARGAV15008
+    link: https://github.com/BHARGAV15008
+  linkedin:
+    username: Bhargav Jani
+    link: https://www.linkedin.com/in/bhargav-jani-77334319b/
+  contact:
+    name: "+91-7984886473"
+    link: "tel:+91-7984886473"
+
+# PROFESSIONAL SUMMARY
+professional_summary: "M.Tech Computer Science student with 1.5+ years of AI/ML experience specializing in computer vision and deep learning. Proven track record in developing real-time ML applications with 95% accuracy. Skilled in Python, PyTorch, TensorFlow with hands-on experience in full-stack development and cloud deployment."
+
+# EDUCATION
+education:
+  - institution: Indraprastha Institute of Information Technology, Delhi
+    degree: M.Tech. in Computer Science and Engineering (CSE)
+    duration: 2024 – Present
+    grade: "CGPA: 6.77"
+    relevant_coursework: "Machine Learning, Cryptography, Network and System Security"
+  - institution: Madhuben and Bhanubhai Patel Institute of Technology, Anand, Gujarat
+    degree: B.E. in Computer Science and Engineering (CSE)
+    duration: 2019 – 2023
+    grade: "CGPA: 8.2"
+    relevant_coursework: "Information Security, Cybersecurity, Digital Forensics, AI and ML, Information Retrieval, Data Mining, Data Visualization, Microprocessor and interfacing, System Software"
+  - institution: Jawahar Navodaya Vidyalaya, Bhavnagar
+    degree: CBSE Higher Secondary Certificate (HSC)
+    duration: 2018 – 2019
+    grade: "Percentage: 69.2%"
+  - institution: Jawahar Navodaya Vidyalaya, Bhavnagar
+    degree: CBSE Secondary School Certificate (SSC)
+    duration: 2016 – 2017
+    grade: "CGPA: 8.0"
+
+# SKILLS
+skills:
+  - title: Programming Languages
+    items:
+      - name: Python
+        rating: 5
+      - name: C/C++
+        rating: 4
+      - name: Java
+        rating: 4
+      - name: JavaScript
+        rating: 4
+      - name: SQL
+        rating: 4
+      - name: PHP
+        rating: 3
+      - name: Bash
+        rating: 4
+      - name: Dart
+        rating: 3
+  - title: Technologies
+    items:
+      - name: Computer Vision
+        rating: 5
+      - name: Deep Learning
+        rating: 5
+      - name: Machine Learning
+        rating: 5
+      - name: Web Technology
+        rating: 4
+      - name: Cybersecurity
+        rating: 4
+      - name: Networking
+        rating: 3
+  - title: Frameworks & Libraries
+    items:
+      - name: PyTorch
+        rating: 5
+      - name: TensorFlow
+        rating: 5
+      - name: MySQL
+        rating: 4
+      - name: MongoDB
+        rating: 4
+      - name: Streamlit
+        rating: 4
+      - name: Django
+        rating: 3
+  - title: Tools & Platforms
+    items:
+      - name: Git
+        rating: 5
+      - name: Linux
+        rating: 5
+      - name: GitLab
+        rating: 4
+      - name: Wireshark
+        rating: 3
+      - name: Elasticsearch
+        rating: 3
+      - name: Firebase
+        rating: 4
+      - name: AWS EC2
+        rating: 4
+      - name: Kubernetes
+        rating: 3
+
+# WORK EXPERIENCE
+work_experience:
+  - title: AI/ML Intern
+    company: Scaledge Technology
+    duration: Feb 2023 - Oct 2023
+    bullets:
+      - Developed computer vision models achieving 95% accuracy in landmark detection using PyTorch and TensorFlow
+      - Implemented real-time object tracking system processing 30+ FPS video streams with deep_sort algorithm
+      - Built scalable ML applications deployed on AWS EC2 with Kubernetes, serving 1000+ concurrent users
+      - Collaborated with 5-member cross-functional team to deliver 3 production-ready ML applications
+      - Reduced model inference time by 40% through optimization techniques and efficient architecture design
+    tech_stack: Machine Learning, Computer Vision, Python, PyTorch, TensorFlow, Keras, AWS EC2, Kubernetes, Linux
+  - title: AI/ML Intern
+    company: Infotech
+    duration: Mar 2022 - Apr 2022
+    bullets:
+      - Completed intensive machine learning training program with hands-on project development
+      - Implemented classification algorithms achieving 88% accuracy on real-world datasets
+      - Developed data preprocessing pipelines using NumPy and Pandas for efficient model training
+      - Gained proficiency in deep learning frameworks and statistical modeling techniques
+    tech_stack: Machine Learning, Python, NumPy, Pandas, Matplotlib, PyTorch, Scikit-learn, Google Colab
+
+# PROJECTS
+projects:
+  - title: Google Landmark Detection System
+    subtitle: Computer Vision Project
+    duration: Feb 2023 - Apr 2023
+    team_size: 2
+    links:
+      - name: GitLab Repository
+        link: https://gitlab.com/scaledge_training/interns-2023/bhargav-babubhai-jani/google-landmark-detection
+    bullets:
+      - Built AI-powered landmark recognition system with 95% accuracy using deep learning and computer vision
+      - "<strong>Implemented 3 detection approaches: </strong> reverse image search, feature matching, and CNN-based classification"
+      - Deployed scalable solution on AWS EC2 with Kubernetes for high availability and load handling
+      - Integrated with Google Photos API and Maps API for enhanced user experience and landmark information
+    tech_stack: Python, PyTorch, Computer Vision, Deep Learning, Streamlit, Kubernetes, AWS EC2, REST APIs
+  - title: Real-time Object Annotation Tool
+    subtitle: Production ML System
+    duration: Jul 2023 - Oct 2023
+    team_size: 3
+    links:
+      - name: GitLab Repository
+        link: https://gitlab.com/scaledge_training/interns-2023/projects_interns/inhouse-annotation-tool/annotation-tool
+    bullets:
+      - Developed production-grade annotation system using deep_sort for real-time object tracking in video streams
+      - Automated data labeling process, reducing manual annotation time by 70% for training datasets
+      - Generated structured JSON/Excel outputs with temporal object data for downstream ML model training
+      - Implemented robust frame-by-frame analysis pipeline processing 500+ hours of video data
+    tech_stack: Deep Learning, PyTorch, TensorFlow, Computer Vision, Python, Streamlit, deep_sort, librosa
+  - title: Virtual Mouse & Keyboard Controller
+    subtitle: HCI Innovation Project
+    duration: May 2022 - Apr 2022
+    team_size: 1
+    bullets:
+      - Developed gesture-based control system using computer vision and machine learning for hands-free interaction
+      - Achieved 92% accuracy in hand gesture recognition using MediaPipe and custom ML models
+      - Implemented eye-tracking functionality for cursor control with 15ms latency for real-time responsiveness
+      - Designed for VR/AR applications and accessibility solutions for disabled users
+    tech_stack: Python, Computer Vision, Machine Learning, MediaPipe, OpenCV, HCI
+  - title: Interactive Crime Reporting Platform
+    subtitle: Full-Stack Web Application
+    duration: Jun 2024
+    team_size: 3
+    links:
+      - name: GitHub Repository
+        link: https://github.com/Odoo-Hackathon/Interactive-map-application-for-real-time-crime-reporting
+    bullets:
+      - Built real-time crime reporting web application with interactive mapping using ReactJS and Node.js
+      - Implemented geolocation-based incident tracking with 99.9% uptime and sub-second response times
+      - Integrated machine learning algorithms for crime pattern analysis and predictive insights
+      - Won hackathon recognition for innovative approach to public safety technology
+    tech_stack: ReactJS, Node.js, Python, Machine Learning, Computer Vision, RESTful APIs, MongoDB
+  - title: Astronomical Event Simulator
+    subtitle: Educational Simulation Tool
+    duration: Aug 2024 - Dec 2024
+    team_size: 4
+    links:
+      - name: GitHub Repository
+        link: https://github.com/BHARGAV15008/Astronomical-Event-Simulation
+    bullets:
+      - Developed interactive astronomical simulation tool for educational purposes using Python and physics modeling
+      - Implemented accurate celestial mechanics calculations for eclipses, meteor showers, and planetary transits
+      - Created user-friendly interface allowing custom date/location inputs for personalized astronomical predictions
+      - Integrated with astronomical databases for real-time celestial data and enhanced simulation accuracy
+    tech_stack: Python, Physics Simulation, Machine Learning, Data Visualization, Mathematical Modeling
+
+# CERTIFICATIONS
+certifications:
+  - "Google Cloud Professional Machine Learning Engineer (In Progress)"
+  - "AWS Machine Learning Specialty (In Progress)"
+  - "Deep Learning Specialization - Coursera (Completed)"
+
+# # POSITIONS OF RESPONSIBILITY
+# leadership:
+#   - position: "<strong>Technical Mentor</strong> at CollabConnect - Mentorship platform for engineering students"
+#     duration: Jul 2021 - Present
+#   - position: "<strong>Web Development Team Lead</strong> - IIITD Playbook, managed team of 5 developers"
+#     duration: Jan 2021 - Present
+#   - position: "<strong>Department Webmaster</strong> - CSE Department, IIIT Delhi official website maintenance"
+#     duration: Feb 2021 - Present
+#   - position: "<strong>President</strong> - Audiobytes Music Club, led 80+ member organization"
+#     duration: May 2021 - Present
+
+# # AWARDS AND ACHIEVEMENTS
+# achievements:
+#   - "<strong>Dean's List Award</strong> for Academic Excellence 2021 - Top 10% of class"
+#   - "<strong>99.87th Percentile</strong> in JEE Main 2019 - Ranked in top 0.2% nationwide"
+#   - "<strong>Hackathon Winner</strong> - Interactive Crime Reporting Platform, Jun 2024"
+#   - "<strong>Gold Medal</strong> in Intraschool Mathematics Olympiad 2018"
+#   - "<strong>Distinction Grade</strong> in Trinity Rock & Pop Vocals Grade 3 examination 2015"
+
+# INTERESTS AND HOBBIES
+interests:
+  - "<strong>Technology:</strong> Artificial Intelligence, Machine Learning, Cyber Security and Ethical Hacking"
+  - "<strong>Sports:</strong> Basketball, Cricket, Chess, Martial Arts"
+  - "<strong>Travel:</strong> Adventure Tourism, Historical Sitesand Cultural Exploration"
+  - "<strong>Learning:</strong> Cybersecurity, Blockchain Technology and Science"

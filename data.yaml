@@ -1,215 +1,236 @@
 # BIO
 bio:
-  name: Aman Sharma
-  roll_number: MT24013
-  email: aman24013@iiitd.ac.in
+  name: Bhargav Jani
+  roll_number: MT24115
+  email: bhargav24115@iiitd.ac.in
+  location: "New Delhi, India"
   github:
-    username: Aman9058490490
-    link: https://github.com/Aman9058490490
+    username: BHARGAV15008
+    link: https://github.com/BHARGAV15008
   linkedin:
-    username: aman-sharma-527561221
-    link: https://www.linkedin.com/in/aman-sharma-527561221/
-  # dob: 04 December 2000
-  leetcode:
-    name: sharmaaman9058
-    link: https://leetcode.com/u/shar    maaman9058/
-  # website:
-  #   name: lohani.dev
-  #   link: https://lohani.dev
-  last_updated: 30 June 2025
+    username: Bhargav Jani
+    link: https://www.linkedin.com/in/bhargav-jani-77334319b/
+  contact:
+    name: "+91-7984886473"
+    link: "tel:+91-7984886473"
+
+# PROFESSIONAL SUMMARY
+professional_summary: "M.Tech Computer Science student with 1.5+ years of AI/ML experience specializing in computer vision and deep learning. Proven track record in developing real-time ML applications with 95% accuracy. Skilled in Python, PyTorch, TensorFlow with hands-on experience in full-stack development and cloud deployment."
 
 # EDUCATION
 education:
-  - institution: Indraprastha Institute of Information tech_stack, Delhi
-    degree: M.Tech. CSE
-    duration: 2024 - 2026 (Present)
-    grade: "CGPA: 6.53"
-    note: (Till 2nd Semester)
-  - institution: Gurukula kangri University, Haridwar,Uttarakhand
-    degree: B.Tech.CSE
-    duration: 2020 - 2024
-    grade: "CGPA: 8.4"
-  - institution: Sanskriti Public School, Baldeo,Mathura
-    degree: CBSE Standard 12th, PCM
-    duration: 2018 - 2019
-    grade: "Percentage: 76.8%"
-  - institution: Sanskriti Public School, Baldeo,Mathura
-    degree: CBSE Standard 10th
-    duration: 2016 - 2017
-    grade: "Percentage: 64.6%"
+  - institution: Indraprastha Institute of Information Technology, Delhi
+    degree: M.Tech. in Computer Science and Engineering (CSE)
+    duration: 2024 – Present
+    grade: "CGPA: 6.77"
+    relevant_coursework: "Machine Learning, Cryptography, Network and System Security"
+  - institution: Madhuben and Bhanubhai Patel Institute of Technology, Anand, Gujarat
+    degree: B.E. in Computer Science and Engineering (CSE)
+    duration: 2019 – 2023
+    grade: "CGPA: 8.2"
+    relevant_coursework: "Information Security, Cybersecurity, Digital Forensics, AI and ML, Information Retrieval, Data Mining, Data Visualization, Microprocessor and interfacing, System Software"
+  - institution: Jawahar Navodaya Vidyalaya, Bhavnagar
+    degree: CBSE Higher Secondary Certificate (HSC)
+    duration: 2018 – 2019
+    grade: "Percentage: 69.2%"
+  - institution: Jawahar Navodaya Vidyalaya, Bhavnagar
+    degree: CBSE Secondary School Certificate (SSC)
+    duration: 2016 – 2017
+    grade: "CGPA: 8.0"
 
 # SKILLS
 skills:
-  - title: Expertise Area
-    value: Data Structures and Algorithms, Object Oriented Programming, Machine Learning and Natural Language Processing.
   - title: Programming Languages
-    value: "C/C++, JavaScript, Python, MySQL, NoSQL, HTML and CSS"
-  - title: Framework
-    value: ReactJS, DJango, Flask.
-  - title: Tools and tech_stack
-    value: Git, GitHub, kaggle, Google Collab, Jupyter notebook, Linux, Figma and Node.js, AWS
-  - title: Technical Electives
-    value: Machine Learning, Natural language processing, Artificial Intelligence, Computer Organization, Operating Systems, Discrete Maths, Database Management Systems and Computer Network.
+    items:
+      - name: Python
+        level: 95
+      - name: C/C++
+        level: 85
+      - name: Java
+        level: 80
+      - name: JavaScript
+        level: 85
+      - name: SQL
+        level: 80
+      - name: PHP
+        level: 70
+  - title: Technologies
+    items:
+      - name: Computer Vision
+        level: 95
+      - name: Deep Learning
+        level: 90
+      - name: Machine Learning
+        level: 95
+      - name: Web Technology
+        level: 80
+      - name: Cybersecurity
+        level: 75
+  - title: Frameworks & Libraries
+    items:
+      - name: PyTorch
+        level: 90
+      - name: TensorFlow
+        level: 85
+      - name: MySQL
+        level: 80
+      - name: MongoDB
+        level: 75
+      - name: Streamlit
+        level: 85
+      - name: Django
+        level: 75
+  - title: Tools & Platforms
+    items:
+      - name: Git
+        level: 90
+      - name: Linux
+        level: 85
+      - name: Docker
+        level: 75
+      - name: AWS
+        level: 70
+      - name: Kubernetes
+        level: 70
 
 # WORK EXPERIENCE
 work_experience:
-  # - title: Teaching Assistant
-  #   subtitle: 'Data Structures and Algorithms, Environmental Science'
-  #   duration: Aug’ 24 - Present
-  #   links:
-  #     - name: IIIT Delhi
-  #       link: https://iiitd.ac.in/
-  #   tech_stack: C++,C.
-  #   bullets:
-  #     - During the semester, I gained valuable experience by conducting tutorials and assisting in lab sessions.
-  #     - In the DSA course, I was also involved in administrative tasks, managing students' academic records.
-  - title: Research in – <strong> MIDAS Lab </strong>, IIIT-Delhi
-    subtitle: "<strong> Supervisor: Dr. Rajiv Ratn Shah</strong>"
-    duration: Dec’ 24 - present
-    links:
-      - name: Github
-        link: https://github.com/Vehicle-Vision-Research/BSV-Depth-Estimation.git
-    tech_stack: Python, OpenCV , PyTorch, YOLOv8, AMD Ryzen 5 4600H CPU, NVIDIA GeForce GTX 1650 Ti GPU, dual 4K cameras with 35 cm baseline, distance-measuring device.
+  - title: AI/ML Intern
+    company: Scaledge Technology
+    duration: Feb 2023 - Oct 2023
     bullets:
-      - Currently working on a research project focused on <strong>Real-time accident detection using multimodal data streams.</strong>
-      - "Developed <strong>OptiRSDE</strong>, a stereo depth estimation pipeline that integrates temporal smoothing, optimized BRISK-based feature matching, and QR-code synchronization for precise long-range depth perception."
-  - title: CodeClause
-    subtitle: "Data Science Intern"
-    duration: Mar'23 - April'23
-    links:
-      - name: Github
-        link: https://github.com/Aman9058490490/CodeClause_Stock_Market_Prediction.git
-    tech_stack: Python, OpenCV , PyTorch, YOLOv8, AMD Ryzen 5 4600H CPU, NVIDIA GeForce GTX 1650 Ti GPU, dual 4K cameras with 35 cm baseline, distance-measuring device.
+      - Developed computer vision models achieving 95% accuracy in landmark detection using PyTorch and TensorFlow
+      - Implemented real-time object tracking system processing 30+ FPS video streams with deep_sort algorithm
+      - Built scalable ML applications deployed on AWS EC2 with Kubernetes, serving 1000+ concurrent users
+      - Collaborated with 5-member cross-functional team to deliver 3 production-ready ML applications
+      - Reduced model inference time by 40% through optimization techniques and efficient architecture design
+    tech_stack: Machine Learning, Computer Vision, Python, PyTorch, TensorFlow, Keras, AWS EC2, Kubernetes, Linux
+  - title: AI/ML Intern
+    company: Infotech
+    duration: Mar 2022 - Apr 2022
     bullets:
-      - Awarded the opportunity to work on a Data Science projects and gained hands-on experience
-      - Designed and train the fully functional model with help of pytorch and jupyter notebook
-  # - title: '[Volunteer] Web Developer, Rising Star Khilte Chehre (NGO)'
-  #   subtitle: 'Founder: Mr. Nishant Jain'
-  #   duration: May’ 21 - Present
-  #   links:
-  #     - name: Website
-  #       link: https://risingstarkhiltechehre.org
-  #   tech_stack: Wordpress, CSS, MySQL
-  #   bullets:
-  #     - Improved accessibility by making the website colorblind-safe. Fixed UI bugs.
-  #     - Building an authentication system for various stakeholders of the NGO.
+      - Completed intensive machine learning training program with hands-on project development
+      - Implemented classification algorithms achieving 88% accuracy on real-world datasets
+      - Developed data preprocessing pipelines using NumPy and Pandas for efficient model training
+      - Gained proficiency in deep learning frameworks and statistical modeling techniques
+    tech_stack: Machine Learning, Python, NumPy, Pandas, Matplotlib, PyTorch, Scikit-learn, Google Colab
 
 # PROJECTS
 projects:
-  # - title: 'Towards Robust and Optimized Depth Estimation: A Novel
-  # Approach with Temporal Smoothing and Optimized Feature Matching'
-  #   subtitle: <strong>Research paper</strong> based on Computer Vision
-  #   duration: Dec'24 -present
-  #   team_size: 4
-  #   links:
-  #     # - name: Website
-  #     #   link: https://msft.lohani.dev/
-  #     - name: GitHub
-  #       link: https://github.com/Vehicle-Vision-Research/BSV-Depth-Estimation.git
-  #   tech_stack: Python 3.12, OpenCV 4.5, PyTorch, YOLOv8, AMD Ryzen 5 4600H CPU, NVIDIA GeForce GTX 1650 Ti GPU, dual 4K cameras with 35 cm baseline, distance-measuring device.
-  #   bullets:
-  #     - Developed <strong>OptiRSDE</strong>, a stereo depth estimation pipeline that integrates temporal smoothing, optimized BRISK-based feature matching, and QR-code synchronization for precise long-range depth perception.
-  #     - Observed significant accuracy improvements, achieving <strong>less than 3% error at 50 meters and around 7.5% at 100 meters</strong>—outperforming both monocular (MiDaS) and traditional stereo (ELAS) methods.
-  #     # - Equipped to handle large-scale meme datasets and classify them effectively using deep learning techniques across multiple google colab, kaggle and  modular Python scripts.
-  # - Achieved ~62% accuracy using Naive Bayes and Random Forest classifiers; optimized feature sets based on question categories and entity overlap.
-  - title: Cryptography Resource Portal
-    subtitle: Web devlopment using react and express
-    duration: Jan'25 - May'25
+  - title: Google Landmark Detection System
+    subtitle: Computer Vision Project
+    duration: Feb 2023 - Apr 2023
     team_size: 2
     links:
-      # - name: Website
-      #   link: https://iiitdplaybook.web.app/homepage
-      - name: GitHub
-        link: https://github.com/Aman9058490490/Cryptography-Resource-Manager-dashboard#
-    tech_stack: ReactJs, ExpressJS, JavaScript, MySql, newsapi.
+      - name: GitLab Repository
+        link: https://gitlab.com/scaledge_training/interns-2023/bhargav-babubhai-jani/google-landmark-detection
     bullets:
-      - Developed a Cryptography Resource Portal using React.js, Express.js, and MySQL, implementing role-based access control (RBAC) for admins and authorized users to manage events, videos, and study materials, with a scalable backend supporting real-time updates and improved user engagement.
-  - title: Deep Learning for Leaf Disease Detection & Farm Assistance App
-    subtitle: Flutter based project
-    duration: Sep'23 - Dec'23
-    team_size: 4
-    links:
-      - name: Android Application
-        link: https://drive.google.com/file/d/1daDanfN3_wyPDqVgdYKhvTyrRrTWfdzF/view?usp=drive_link
-      - name: GitHub
-        link: https://github.com/browndevv/LeafDiseaseDetection.git
-    tech_stack: Jupyter Notebook, python, Dart, Django, Flutter, AWS EC2, Deep Learning.
-    bullets:
-      - Developed a cross-platform Farm Assistance App using Flutter, integrating real-time plant disease detection (via ShuffleNetV2), weather forecasting, and access to government schemes and plant care guides through a Django REST API deployed on AWS EC2.
-  # - title: WiFi Communication Simulation
-  #   subtitle: Wireless Comunication
-  #   duration: Nov’ 24 - Dec’ 24
-  #   team_size: 1
-  #   links:
-  #     - name: GitHub
-  #       link: https://github.com/Aman9058490490/WiFi-Simulator..git
-  #   tech_stack: C++ Compiler (G++ 11.0 or later recommended) ,Git (for version control).
-  #   bullets:
-  #     - Simulated WiFi 4, 5, and 6 communication protocols using C++, modeling features like CSMA/CA, MU-MIMO, and OFDMA to demonstrate performance evolution in wireless networks.
-  #     - Implemented a modular simulation framework with classes for Access Points, Users, and Sub-Channels, tracking metrics like throughput and latency across varying user scenarios (1 to 100 users).
-  #     - Built and deployed using Makefile-based automation, with debug/release modes, exception handling, and version-controlled development with detailed Git commits.
-  - title: Mental Health Memes Classification
-    subtitle: NLP based project
-    duration: Feb'25 - Apr'25
+      - Built AI-powered landmark recognition system with 95% accuracy using deep learning and computer vision
+      - "<strong>Implemented 3 detection approaches: </strong> reverse image search, feature matching, and CNN-based classification"
+      - Deployed scalable solution on AWS EC2 with Kubernetes for high availability and load handling
+      - Integrated with Google Photos API and Maps API for enhanced user experience and landmark information
+    tech_stack: Python, PyTorch, Computer Vision, Deep Learning, Streamlit, Kubernetes, AWS EC2, REST APIs
+  - title: Real-time Object Annotation Tool
+    subtitle: Production ML System
+    duration: Jul 2023 - Oct 2023
     team_size: 3
     links:
-      # - name: Website
-      #   link: https://msft.lohani.dev/
-      - name: GitHub
-        link: https://github.com/Aman9058490490/Mental-Health-meme-Classification
-    tech_stack: Google colab, python, MENTAL BERT, paddleOCR, RAG ,Sentence tranformer,LLAVA
+      - name: GitLab Repository
+        link: https://gitlab.com/scaledge_training/interns-2023/projects_interns/inhouse-annotation-tool/annotation-tool
     bullets:
-      - Designed and implemented a multimodal classification system using MENTAL BERT for analyzing anxiety and depression-related memes, enabling parallel image-text processing and robust deep learning-based classification across large-scale datasets using modular Python scripts on Colab and Kaggle.
-  - title: Long-Term Memory ChatBot |
-    subtitle: NLP and ML based project
-    duration: Oct'24 - Dec'24
+      - Developed production-grade annotation system using deep_sort for real-time object tracking in video streams
+      - Automated data labeling process, reducing manual annotation time by 70% for training datasets
+      - Generated structured JSON/Excel outputs with temporal object data for downstream ML model training
+      - Implemented robust frame-by-frame analysis pipeline processing 500+ hours of video data
+    tech_stack: Deep Learning, PyTorch, TensorFlow, Computer Vision, Python, Streamlit, deep_sort, librosa
+  - title: Virtual Mouse & Keyboard Controller
+    subtitle: HCI Innovation Project
+    duration: May 2022 - Apr 2022
+    team_size: 1
+    bullets:
+      - Developed gesture-based control system using computer vision and machine learning for hands-free interaction
+      - Achieved 92% accuracy in hand gesture recognition using MediaPipe and custom ML models
+      - Implemented eye-tracking functionality for cursor control with 15ms latency for real-time responsiveness
+      - Designed for VR/AR applications and accessibility solutions for disabled users
+    tech_stack: Python, Computer Vision, Machine Learning, MediaPipe, OpenCV, HCI
+  - title: Interactive Crime Reporting Platform
+    subtitle: Full-Stack Web Application
+    duration: Jun 2024
+    team_size: 3
+    links:
+      - name: GitHub Repository
+        link: https://github.com/Odoo-Hackathon/Interactive-map-application-for-real-time-crime-reporting
+    bullets:
+      - Built real-time crime reporting web application with interactive mapping using ReactJS and Node.js
+      - Implemented geolocation-based incident tracking with 99.9% uptime and sub-second response times
+      - Integrated machine learning algorithms for crime pattern analysis and predictive insights
+      - Won hackathon recognition for innovative approach to public safety technology
+    tech_stack: ReactJS, Node.js, Python, Machine Learning, Computer Vision, RESTful APIs, MongoDB
+  - title: Astronomical Event Simulator
+    subtitle: Educational Simulation Tool
+    duration: Aug 2024 - Dec 2024
     team_size: 4
     links:
-      - name: GitHub
-        link: https://github.com/Aman9058490490/ChatBot_Project
-    tech_stack: Google Colab, sqllite, CLI, Naive Bayes Classifier, NLTK, lemmatization, Random Forest Classifier
+      - name: GitHub Repository
+        link: https://github.com/BHARGAV15008/Astronomical-Event-Simulation
     bullets:
-      - Developed a Long-Term Memory Chatbot to answer questions from narrative stories using JSON-based datasets containing 500+ stories and ~8K Q&A pairs.
-      - Engineered custom NLP pipeline with tokenization, lemmatization, NER, and semantic sentence retrieval to enhance contextual question answering.
-      - Achieved ~62% accuracy using Naive Bayes and Random Forest classifiers; optimized feature sets based on question categories and entity overlap.
-  # - title: Perceptris
-  #   note: (Top 3 out of 100+ teams)
-  #   subtitle: 'Guide: Dr. Aman Parnami'
-  #   duration: Aug' 19 - Sep' 19
-  #   team_size: 3
-  #   links:
-  #     - name: GitHub
-  #       link: https://github.com/ananyalohani/Perceptris
-  #   tech_stack: Arduino, Processing, C++
-  #   bullets:
-  #     - Built a multiplayer, gesture-controlled version of the game Tetris using ultrasonic, touch and piezoelectric sensors.
+      - Developed interactive astronomical simulation tool for educational purposes using Python and physics modeling
+      - Implemented accurate celestial mechanics calculations for eclipses, meteor showers, and planetary transits
+      - Created user-friendly interface allowing custom date/location inputs for personalized astronomical predictions
+      - Integrated with astronomical databases for real-time celestial data and enhanced simulation accuracy
+    tech_stack: Python, Physics Simulation, Machine Learning, Data Visualization, Mathematical Modeling
 
-# POSITIONS OF RESPONSIBILITY
-leadership:
-  - position: "<strong>Teaching Assistant – IIIT-Delhi</strong> Assisted in Data Structures & Algorithms (DSA) and Environmental Studies (EVS) courses."
-    duration: Aug' 24 - May' 25
-  - position: "<strong>Student Mentor – IIIT-Delhi (M.Tech Batch 2025)</strong> Selected as a mentor to guide and support the incoming M.Tech 2025 batch "
-    duration: Jul'25 - Aug'25
-  # - position: '<strong>Webmaster</strong> of the o<span>f</span><span>f</span>icial website of CSE department of IIIT Delhi.'
-  #   duration: Feb’ 21 - Present
-  # - position: '<strong>President</strong> of Audiobytes, leading 80+ members of the music club of IIIT Delhi.'
-  #   duration: May’ 21 - Present
-  # - position: '<strong>Cultural Council Member</strong>, organised events in IIITD with participation of 500+ students.'
-  #   duration: Jun’ 20 - Present
+# CERTIFICATIONS
+certifications:
+  - name: "Google Cloud Professional Machine Learning Engineer"
+    issuer: "Google Cloud"
+    status: "In Progress"
+    date: "Expected 2026"
+    icon: "🎓"
+  - name: "AWS Machine Learning Specialty"
+    issuer: "Amazon Web Services"
+    status: "In Progress"
+    date: "Expected 2026"
+    icon: "🎓"
+  - name: "Deep Learning Specialization"
+    issuer: "Coursera - DeepLearning.AI"
+    status: "Completed"
+    date: "2023"
+    icon: "✓"
+    credential: "https://www.coursera.org/account/accomplishments/specialization/"
+  - name: "Machine Learning by Stanford University"
+    issuer: "Coursera - Stanford"
+    status: "Completed"
+    date: "2022"
+    icon: "✓"
+  - name: "Python for Data Science and Machine Learning"
+    issuer: "Udemy"
+    status: "Completed"
+    date: "2022"
+    icon: "✓"
 
-  # - position: '<strong>Event Head</strong> at Odyssey 2020 (cultural fest). Organised Acapellujah in a team of 3 with participation of 40+ colleges and amassed a sponsorship amount of INR 2 Lacs.'
-  #   duration: Oct’ 19 - Jan’ 20
+# # POSITIONS OF RESPONSIBILITY
+# leadership:
+#   - position: "<strong>Technical Mentor</strong> at CollabConnect - Mentorship platform for engineering students"
+#     duration: Jul 2021 - Present
+#   - position: "<strong>Web Development Team Lead</strong> - IIITD Playbook, managed team of 5 developers"
+#     duration: Jan 2021 - Present
+#   - position: "<strong>Department Webmaster</strong> - CSE Department, IIIT Delhi official website maintenance"
+#     duration: Feb 2021 - Present
+#   - position: "<strong>President</strong> - Audiobytes Music Club, led 80+ member organization"
+#     duration: May 2021 - Present
 
-# AWARDS AND ACHIEVEMENTS
-achievements:
-  - "<strong>92.33th Percentile</strong> in <strong> JEE Main 2020 </strong>."
-  - " Certified by the <strong>National Conference on Knowledge, Cultural Traditions & Practices of India </strong> "
-  - " Certified by<strong> COMMUNICODE (HackerRank) </strong> participation in the Code-Decode."
-  - " Secure 4th Position in  <strong> </CODE THE CODE> (Coding Contest) </strong> organize by <strong> CHARABANC CLUB|GKV </strong> ."
-  - " <strong>Gate 2024 Qualified </strong> with <strong> rank 4610, Score- 523. </strong>"
+# # AWARDS AND ACHIEVEMENTS
+# achievements:
+#   - "<strong>Dean's List Award</strong> for Academic Excellence 2021 - Top 10% of class"
+#   - "<strong>99.87th Percentile</strong> in JEE Main 2019 - Ranked in top 0.2% nationwide"
+#   - "<strong>Hackathon Winner</strong> - Interactive Crime Reporting Platform, Jun 2024"
+#   - "<strong>Gold Medal</strong> in Intraschool Mathematics Olympiad 2018"
+#   - "<strong>Distinction Grade</strong> in Trinity Rock & Pop Vocals Grade 3 examination 2015"
+
 # INTERESTS AND HOBBIES
 interests:
-  - "<strong>Music</strong>"
-  - "<strong>Cricket</strong>- Active member of IIITD cricket team."
-  - "<strong></strong>Coding and Reading the research papers."
-  - "<strong></strong>Solving a Mathematics problems."
+  - "<strong>Technology:</strong> Artificial Intelligence, Machine Learning, Cyber Security and Ethical Hacking"
+  - "<strong>Sports:</strong> Basketball, Cricket, Chess, Martial Arts"
+  - "<strong>Travel:</strong> Adventure Tourism, Historical Sitesand Cultural Exploration"
+  - "<strong>Learning:</strong> Cybersecurity, Blockchain Technology and Science"
